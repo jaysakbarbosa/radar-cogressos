@@ -76,7 +76,11 @@
    "name": "30th International Conference on Artificial Intelligence and Statistics",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "AI",
     "Machine Learning",
@@ -163,7 +167,9 @@
    "name": "15th Computing Conference 2027 – Round 2",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "HPC",
@@ -462,7 +468,10 @@
    "name": "International Conference on Software and Computer Applications",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "software",
     "computer applications"
@@ -482,7 +491,10 @@
    "name": "International Conference on Software and Computer Applications",
    "parent_conference": "ICSA 2027",
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "software",
     "computer applications"
@@ -545,7 +557,9 @@
    "name": "IEEE Computer Society Special Issue on AI for Software Engineering",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "Software Engineering",
@@ -633,7 +647,9 @@
    "name": "Inova Startups 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "startup",
     "innovation",
@@ -697,7 +713,8 @@
    "parent_conference": null,
    "qualis": "B1",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "IoT",
@@ -720,7 +737,10 @@
    "name": "IEEE Latin American Conference on Internet of Things 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "IoT",
     "cyber‑physical systems",
@@ -784,7 +804,9 @@
    "name": "Medical Imaging with Deep Learning 2027",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "medical imaging",
     "deep learning",
@@ -1059,7 +1081,11 @@
    "name": "SP Global Tech – Programa de Internacionalização de Empresas de Base Tecnológica",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "internationalization",
     "technology",
