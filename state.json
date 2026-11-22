@@ -235,7 +235,9 @@
    "name": "EACL 2027 Workshops",
    "parent_conference": "EACL 2027",
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "NLP",
     "computational linguistics"
@@ -1235,7 +1237,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "Computer Vision",
