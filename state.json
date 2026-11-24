@@ -63,31 +63,6 @@
    ],
    "url": "https://www.allconferencealert.com/ieee/may"
   },
-  "aistats2027|main_track|": {
-   "acronym": "AISTATS 2027",
-   "archival": true,
-   "deadline": "2026-11-23",
-   "deadline_type": "full_paper",
-   "event_date": "2027-05-03",
-   "id": 32,
-   "indexing": "JMLR",
-   "kind": "main_track",
-   "location": "Montreal, Canada (presencial)",
-   "name": "30th International Conference on Artificial Intelligence and Statistics",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "AI",
-    "Machine Learning",
-    "Statistics"
-   ],
-   "url": "https://virtual.aistats.org/Conferences/2027/CallForPapers"
-  },
   "case2027|main_track|": {
    "acronym": "CASE 2027",
    "archival": true,
@@ -168,7 +143,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "AI",
@@ -300,7 +276,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "capacitação",
@@ -472,7 +449,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "software",
@@ -495,7 +473,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "software",
@@ -560,7 +539,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "AI",
@@ -650,7 +630,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "startup",
@@ -891,7 +872,8 @@
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "Network Operations",
@@ -1069,31 +1051,6 @@
     "Data Mining"
    ],
    "url": "https://mlciv.com/ai-deadlines"
-  },
-  "spglobaltech2027|grant|": {
-   "acronym": "SP Global Tech 2027",
-   "archival": null,
-   "deadline": "2026-11-22",
-   "deadline_type": "grant",
-   "event_date": null,
-   "id": 47,
-   "indexing": null,
-   "kind": "grant",
-   "location": "São Paulo, Brasil",
-   "name": "SP Global Tech – Programa de Internacionalização de Empresas de Base Tecnológica",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "internationalization",
-    "technology",
-    "startup"
-   ],
-   "url": "https://agencia.fapesp.br/sp-global-tech-seleciona-startups-para-programa-de-internacionalizacao/59563"
   },
   "spra2027|main_track|": {
    "acronym": "SPRA 2027",
