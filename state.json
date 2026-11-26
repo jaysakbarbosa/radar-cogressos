@@ -341,7 +341,9 @@
    "name": "International Conference on Image and Graphics Processing",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "image processing",
     "computer graphics"
@@ -403,7 +405,8 @@
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "Multimedia",
@@ -433,54 +436,6 @@
     "probabilistic modeling"
    ],
    "url": "https://icml.cc/Conferences/2027/CallForPapers"
-  },
-  "icsa2027|main_track|": {
-   "acronym": "ICSA 2027",
-   "archival": null,
-   "deadline": "2026-11-25",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-22",
-   "id": 40,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Malaysia",
-   "name": "International Conference on Software and Computer Applications",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "software",
-    "computer applications"
-   ],
-   "url": "https://www.iconf.com/news/887"
-  },
-  "icsa2027|workshop|icsa 2027": {
-   "acronym": "ICSA 2027",
-   "archival": null,
-   "deadline": "2026-11-25",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-22",
-   "id": 42,
-   "indexing": null,
-   "kind": "workshop",
-   "location": "Malaysia",
-   "name": "International Conference on Software and Computer Applications",
-   "parent_conference": "ICSA 2027",
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "software",
-    "computer applications"
-   ],
-   "url": "https://www.iconf.com/news/887"
   },
   "icse2027|main_track|": {
    "acronym": "ICSE 2027",
@@ -697,7 +652,8 @@
    "qualis": "B1",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "IoT",
@@ -722,7 +678,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "IoT",
