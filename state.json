@@ -249,7 +249,10 @@
    "name": "15th Computing Conference 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "AI",
     "HPC",
@@ -300,7 +303,11 @@
    "name": "Computer Supported Cooperative Work and Distributed Systems (CSCWD) 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "HCI",
     "collaborative systems",
@@ -532,7 +539,10 @@
    "name": "Generative AI & Vision Conference 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "generative AI",
     "computer vision",
@@ -1110,7 +1120,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "startup",
@@ -1380,7 +1391,8 @@
    "qualis": "A1",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Network Operations",
@@ -1424,7 +1436,10 @@
    "name": "Privacy Symposium 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "privacy",
     "data governance",
@@ -1891,7 +1906,10 @@
    "name": "VISAPP 2027 – International Conference on Computer Vision Theory and Applications",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "3D vision",
     "motion",
