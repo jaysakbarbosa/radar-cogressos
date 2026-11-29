@@ -251,7 +251,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "AI",
@@ -278,7 +279,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "AI",
@@ -413,7 +415,8 @@
    "parent_conference": "EACL 2027",
    "qualis": "A1",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "NLP",
@@ -541,7 +544,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "generative AI",
@@ -1009,7 +1013,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "AI",
@@ -1173,58 +1178,6 @@
     "multidimensional signals"
    ],
    "url": "https://signalprocessingsociety.org/events"
-  },
-  "latiniot2027|main_track|": {
-   "acronym": "LatinIoT 2027",
-   "archival": true,
-   "deadline": "2026-11-28",
-   "deadline_type": "full_paper",
-   "event_date": "2027-04-28",
-   "id": 24,
-   "indexing": "IEEE",
-   "kind": "main_track",
-   "location": "Santiago, Chile",
-   "name": "IEEE Latin American Conference on Internet of Things 2027",
-   "parent_conference": null,
-   "qualis": "B1",
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "IoT",
-    "Cyber Physical Systems",
-    "Embedded Systems",
-    "Wireless Communications"
-   ],
-   "url": "https://easychair.org/cfp/latinIoT2027"
-  },
-  "lciot2027|main_track|": {
-   "acronym": "LC-IoT 2027",
-   "archival": true,
-   "deadline": "2026-11-28",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 54,
-   "indexing": "IEEE Xplore",
-   "kind": "main_track",
-   "location": "Santiago, Chile",
-   "name": "IEEE Latin American Conference on Internet of Things 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "IoT",
-    "cyber‑physical systems",
-    "embedded systems",
-    "wireless communications"
-   ],
-   "url": "https://easychair.org/cfp/latinIoT2027"
   },
   "memea2027|main_track|": {
    "acronym": "MeMeA 2027",
@@ -1438,7 +1391,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "privacy",
