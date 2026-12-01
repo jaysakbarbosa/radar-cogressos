@@ -13,7 +13,9 @@
    "name": "AAAI Conference on Artificial Intelligence 2027",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Artificial Intelligence",
     "Machine Learning",
@@ -291,31 +293,6 @@
     "Sustainable Computing"
    ],
    "url": "https://saiconference.com/Computing/CallforPapers"
-  },
-  "cscwd2027|main_track|": {
-   "acronym": "CSCWD 2027",
-   "archival": null,
-   "deadline": "2026-11-30",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 77,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "online",
-   "name": "Computer Supported Cooperative Work and Distributed Systems (CSCWD) 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "HCI",
-    "collaborative systems",
-    "distributed computing"
-   ],
-   "url": "https://researchguru.ai/conferences/field/human-computer-interaction"
   },
   "cui2027|main_track|": {
    "acronym": "CUI 2027",
@@ -863,7 +840,8 @@
    "qualis": "A1",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Multimedia",
@@ -948,7 +926,9 @@
    "name": "The 10th International Conference on Computer Science and Artificial Intelligence 2026",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "computer science",
     "artificial intelligence"
@@ -1109,32 +1089,6 @@
     "pattern recognition"
    ],
    "url": "https://ijcb2027.ieee-biometrics.org/call-for-papers"
-  },
-  "inovastartups2027|grant|": {
-   "acronym": "Inova Startups 2027",
-   "archival": null,
-   "deadline": "2026-11-30",
-   "deadline_type": "grant",
-   "event_date": null,
-   "id": 46,
-   "indexing": null,
-   "kind": "grant",
-   "location": "online",
-   "name": "Inova Startups 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "startup",
-    "entrepreneurship",
-    "innovation",
-    "investment"
-   ],
-   "url": "https://aloratecnologia.com.br/inova-startups"
   },
   "iros2027|main_track|": {
    "acronym": "IROS 2027",
@@ -1329,31 +1283,6 @@
    ],
    "url": "https://www.opencurious.com/ai-conference-deadlines"
   },
-  "noms2027|main_track|": {
-   "acronym": "NOMS 2027",
-   "archival": true,
-   "deadline": "2026-11-30",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 25,
-   "indexing": "IEEE",
-   "kind": "main_track",
-   "location": "Online",
-   "name": "IEEE/IFIP Network Operations and Management Symposium 2027",
-   "parent_conference": null,
-   "qualis": "A1",
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "Network Operations",
-    "Management",
-    "Communications"
-   ],
-   "url": "https://www.facebook.com/IEEEComSoc/posts/ieee-secon-2027-is-now-accepting-submissions-we-invite-researchers-academicians-/1469165335245775"
-  },
   "precisionmedai2027|main_track|": {
    "acronym": "PrecisionMed AI 2027",
    "archival": true,
@@ -1497,7 +1426,9 @@
    "name": "XXII Simpósio Brasileiro de Sistemas Colaborativos",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "sistemas colaborativos",
     "tecnologias de apoio à colaboração"
@@ -1862,7 +1793,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "3D vision",
