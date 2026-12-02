@@ -238,62 +238,6 @@
    ],
    "url": "https://cobep2027.softaliza.com.br"
   },
-  "computing2027|main_track|": {
-   "acronym": "Computing 2027",
-   "archival": true,
-   "deadline": "2026-12-01",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 96,
-   "indexing": "Springer",
-   "kind": "main_track",
-   "location": "online",
-   "name": "15th Computing Conference 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "AI",
-    "HPC",
-    "Quantum",
-    "Cloud",
-    "Edge",
-    "Sustainable Computing"
-   ],
-   "url": "https://saiconference.com/Computing/CallforPapers"
-  },
-  "computingconf2027|main_track|": {
-   "acronym": "ComputingConf 2027",
-   "archival": true,
-   "deadline": "2026-12-01",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 56,
-   "indexing": "Springer",
-   "kind": "main_track",
-   "location": "Online",
-   "name": "15th Computing Conference 2027 – Round 2",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "AI",
-    "HPC",
-    "Quantum Computing",
-    "Cloud",
-    "Edge",
-    "Sustainable Computing"
-   ],
-   "url": "https://saiconference.com/Computing/CallforPapers"
-  },
   "cui2027|main_track|": {
    "acronym": "CUI 2027",
    "archival": true,
@@ -505,31 +449,6 @@
     "dependability"
    ],
    "url": "https://www.ieee-ras.org/event/2027-ieee-engineering-reliable-autonomous-systems-eras-73631"
-  },
-  "generativeaivision2027|main_track|": {
-   "acronym": "Generative AI & Vision 2027",
-   "archival": true,
-   "deadline": "2026-12-01",
-   "deadline_type": "full_paper",
-   "event_date": "2027-04-15",
-   "id": 66,
-   "indexing": "IEEE, CVF",
-   "kind": "main_track",
-   "location": "online",
-   "name": "Generative AI & Vision Conference 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "generative AI",
-    "computer vision",
-    "deep learning"
-   ],
-   "url": "https://saiconference.com/CVC/CallforPapers/generative-ai-vision"
   },
   "horizoneurope2027|grant|": {
    "acronym": "Horizon Europe 2027",
@@ -978,31 +897,6 @@
    ],
    "url": "https://www.computer.org/publications/author-resources/calls-for-papers"
   },
-  "ieeecsaise2026|main_track|": {
-   "acronym": "IEEE CS AISE 2026",
-   "archival": true,
-   "deadline": "2026-12-01",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 55,
-   "indexing": "IEEE",
-   "kind": "main_track",
-   "location": "Online",
-   "name": "IEEE Computer Society Special Issue on AI for Software Engineering",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "AI",
-    "Software Engineering",
-    "Machine Learning"
-   ],
-   "url": "https://www.computer.org/publications/author-resources/calls-for-papers"
-  },
   "ieeesmc2027|main_track|": {
    "acronym": "IEEE SMC 2027",
    "archival": true,
@@ -1190,7 +1084,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "medical imaging",
@@ -1304,31 +1199,6 @@
     "clinical decision support"
    ],
    "url": "https://healthcare.pagesconferences.org/call-for-papers"
-  },
-  "privacysymposium2027|main_track|": {
-   "acronym": "Privacy Symposium 2027",
-   "archival": true,
-   "deadline": "2026-12-01",
-   "deadline_type": "full_paper",
-   "event_date": "2027-04-26",
-   "id": 70,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Venice, Italy",
-   "name": "Privacy Symposium 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "privacy",
-    "data governance",
-    "regulatory compliance"
-   ],
-   "url": "https://privacysymposium.org/call-for-papers"
   },
   "rss2027|main_track|": {
    "acronym": "RSS 2027",
