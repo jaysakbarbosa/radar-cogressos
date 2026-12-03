@@ -653,7 +653,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "image processing",
@@ -716,7 +717,9 @@
    "name": "International Conference on Learning Representations 2027",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Deep Learning",
     "Representation Learning",
