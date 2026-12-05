@@ -1764,31 +1764,6 @@
    ],
    "url": "https://miccai.org/2026/12/01/miccai-2027-abstract-deadline-copy"
   },
-  "midl2027|main_track|": {
-   "acronym": "MIDL 2027",
-   "archival": null,
-   "deadline": "2026-12-04",
-   "deadline_type": "full_paper",
-   "event_date": "2027-07-14",
-   "id": 4,
-   "indexing": "OpenReview",
-   "kind": "main_track",
-   "location": "Porto, Portugal",
-   "name": "Medical Imaging with Deep Learning 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "medical imaging",
-    "deep learning",
-    "computer vision"
-   ],
-   "url": "https://2027.midl.io/important-dates"
-  },
   "ml4h2027|main_track|": {
    "acronym": "ML4H 2027",
    "archival": true,
@@ -1864,7 +1839,11 @@
    "name": "Encontro de Mulheres e Carreira em Tecnologia",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "women",
     "career",
