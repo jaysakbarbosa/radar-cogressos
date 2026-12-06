@@ -2525,7 +2525,9 @@
    "name": "UT Austin Portugal Research Sprint Residencies",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "IA",
     "ciência de dados",
