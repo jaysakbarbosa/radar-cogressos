@@ -14,7 +14,8 @@
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "Artificial Intelligence",
@@ -556,30 +557,6 @@
    ],
    "url": "https://doity.com.br/deep-tech-summit-2027"
   },
-  "eacl2027|workshop|eacl 2027": {
-   "acronym": "EACL 2027",
-   "archival": true,
-   "deadline": "2026-12-06",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 10,
-   "indexing": "PMLR",
-   "kind": "workshop",
-   "location": "Athens, Greece",
-   "name": "EACL 2027 Workshops",
-   "parent_conference": "EACL 2027",
-   "qualis": "A1",
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "NLP",
-    "computational linguistics"
-   ],
-   "url": "https://2027.eacl.org/calls/workshops"
-  },
   "ease2027|workshop|ease 2027": {
    "acronym": "EASE 2027",
    "archival": true,
@@ -1059,7 +1036,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "image processing",
@@ -1290,7 +1268,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "computer science",
@@ -1826,31 +1805,6 @@
    ],
    "url": "https://trybibby.com/conference-deadlines"
   },
-  "mulherestechrio2026|event|": {
-   "acronym": "Mulheres Tech Rio 2026",
-   "archival": false,
-   "deadline": "2026-12-07",
-   "deadline_type": "registration",
-   "event_date": "2026-12-02",
-   "id": 123,
-   "indexing": null,
-   "kind": "event",
-   "location": "Rio de Janeiro, Brazil",
-   "name": "Encontro de Mulheres e Carreira em Tecnologia",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "women",
-    "career",
-    "technology"
-   ],
-   "url": "https://womakerscode.substack.com/p/370-bolsas-de-estudo-encontro-de"
-  },
   "neurips2027|main_track|": {
    "acronym": "NeurIPS 2027",
    "archival": true,
@@ -2072,7 +2026,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "collaborative systems",
