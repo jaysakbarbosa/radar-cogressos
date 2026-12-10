@@ -1101,7 +1101,8 @@
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "Deep Learning",
