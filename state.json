@@ -1021,30 +1021,6 @@
    ],
    "url": "https://ice-conference.org"
   },
-  "icigp2027|main_track|": {
-   "acronym": "ICIGP 2027",
-   "archival": null,
-   "deadline": "2026-12-10",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-15",
-   "id": 41,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "China",
-   "name": "International Conference on Image and Graphics Processing",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "image processing",
-    "computer graphics"
-   ],
-   "url": "https://www.iconf.com/news/887"
-  },
   "icip2027|main_track|": {
    "acronym": "ICIP 2027",
    "archival": true,
