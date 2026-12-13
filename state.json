@@ -36,7 +36,8 @@
    "qualis": "A1",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Artificial Intelligence",
@@ -1333,7 +1334,10 @@
    "name": "International Conference on Artificial Intelligence and Engineering Systems",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "artificial intelligence",
     "machine vision",
@@ -2262,7 +2266,11 @@
    "name": "IV Seminário sobre Conhecimento, Inovação e Comunicação em Serviços de Saúde – IV KIC Saúde Brasil 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "inteligência artificial",
     "biotecnologia",
@@ -2745,7 +2753,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Sistemas Colaborativos",
@@ -3064,7 +3073,11 @@
    "name": "South Summit Brazil 2027 – Startup Competition",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "startup",
     "innovation",
@@ -3320,7 +3333,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "IA",
