@@ -79,7 +79,9 @@
    "name": "Advances in Computer-Human Interactions (ACHI) 2027 – The Twentieth International Conference on Advances in Computer-Human Interactions",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "HCI",
     "games",
