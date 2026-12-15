@@ -1637,7 +1637,8 @@
    "qualis": "A1",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Deep Learning",
@@ -1827,30 +1828,6 @@
     "Machine Learning"
    ],
    "url": "https://reviewpaper.ai/deadlines"
-  },
-  "icsai2026|main_track|": {
-   "acronym": "ICSAI 2026",
-   "archival": true,
-   "deadline": "2026-12-14",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 95,
-   "indexing": "IEEE, ACM",
-   "kind": "main_track",
-   "location": "Beijing, China",
-   "name": "The 10th International Conference on Computer Science and Artificial Intelligence 2026",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "computer science",
-    "artificial intelligence"
-   ],
-   "url": "https://www.conferencealert.com/eventdetail/2629124"
   },
   "icse2027|main_track|": {
    "acronym": "ICSE 2027",
@@ -3061,31 +3038,6 @@
     "startup"
    ],
    "url": "https://www.southsummit.io/e/brazil-2027/en"
-  },
-  "southsummitbrazil2027|grant|": {
-   "acronym": "South Summit Brazil 2027",
-   "archival": null,
-   "deadline": "2026-12-14",
-   "deadline_type": "grant",
-   "event_date": "2027-04-14",
-   "id": 158,
-   "indexing": null,
-   "kind": "grant",
-   "location": "Porto Alegre, Brazil",
-   "name": "South Summit Brazil 2027 – Startup Competition",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "startup",
-    "innovation",
-    "entrepreneurship"
-   ],
-   "url": "https://brasilinovador.com.br/south-summit-brazil-abre-inscricoes-para-a-competicao-global-de-startups-da-edicao-2027-em-porto-alegre"
   },
   "specialissuemlforcybersecurity2027|grant|": {
    "acronym": "Special Issue ML for Cybersecurity 2027",
