@@ -21,31 +21,6 @@
    ],
    "url": "https://www.aischolar.com/news/article/academic-conferences-singapore-2027?invite=wiki"
   },
-  "aaai2027|main_track|": {
-   "acronym": "AAAI 2027",
-   "archival": true,
-   "deadline": "2026-12-15",
-   "deadline_type": "full_paper",
-   "event_date": "2027-02-16",
-   "id": 57,
-   "indexing": "AAAI, IEEE",
-   "kind": "main_track",
-   "location": "Montréal, Canada",
-   "name": "AAAI Conference on Artificial Intelligence 2027",
-   "parent_conference": null,
-   "qualis": "A1",
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Robotics"
-   ],
-   "url": "https://trybibby.com/conference-deadlines/ai"
-  },
   "aaier2027|main_track|": {
    "acronym": "AAIER 2027",
    "archival": true,
@@ -379,7 +354,9 @@
    "name": "3rd International Conference on AI in Medicine and Healthcare",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "medicine",
@@ -2232,31 +2209,6 @@
    ],
    "url": "https://ieee-iv.org/2027/contributions/call-for-industry-papers"
   },
-  "ivkicsadebrasil2027|event|": {
-   "acronym": "IV KIC Saúde Brasil 2027",
-   "archival": null,
-   "deadline": "2026-12-15",
-   "deadline_type": "full_paper",
-   "event_date": "2027-03-17",
-   "id": 166,
-   "indexing": null,
-   "kind": "event",
-   "location": "Brasil (local a definir)",
-   "name": "IV Seminário sobre Conhecimento, Inovação e Comunicação em Serviços de Saúde – IV KIC Saúde Brasil 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "inteligência artificial",
-    "biotecnologia",
-    "saúde digital"
-   ],
-   "url": "https://www.instagram.com/p/DgdDrlUFga7"
-  },
   "ivmsp2027|workshop|": {
    "acronym": "IVMSP 2027",
    "archival": true,
@@ -2716,31 +2668,6 @@
     "IoT"
    ],
    "url": "https://sbrc.sbc.org.br/2027/index.php/chamada-de-trabalhos"
-  },
-  "sbsc2027|main_track|": {
-   "acronym": "SBSC 2027",
-   "archival": true,
-   "deadline": "2026-12-15",
-   "deadline_type": "full_paper",
-   "event_date": "2027-06-07",
-   "id": 90,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Recife, Brazil",
-   "name": "Simpósio Brasileiro de Sistemas Colaborativos 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "Sistemas Colaborativos",
-    "Colaboração",
-    "Soberania Digital"
-   ],
-   "url": "https://sbsc.sbc.org.br/2027/index.php/chamadas"
   },
   "sbsr2027|main_track|": {
    "acronym": "SBSR 2027",
