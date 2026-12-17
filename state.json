@@ -98,7 +98,9 @@
    "name": "ACM Transactions on Privacy and Security 2026",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "security",
     "privacy",
@@ -140,7 +142,9 @@
    "name": "AI4X 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Artificial Intelligence",
     "Machine Learning"
@@ -420,7 +424,9 @@
    "name": "International Conference on Advanced Systems and Emergent Technologies",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "systems",
     "emergent technologies"
@@ -738,7 +744,9 @@
    "name": "6th International Conference on Emerging Electronics and Automation 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "control",
     "robotics",
