@@ -122,7 +122,11 @@
    "name": "3rd International Conference on Advances in Computer Vision Research and Applications",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "computer vision",
     "image processing",
@@ -614,7 +618,9 @@
    "name": "6th International Conference on Computer, Artificial Intelligence and Control Engineering",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "computer",
     "artificial_intelligence",
@@ -1617,7 +1623,9 @@
    "name": "International Conference on Artificial Intelligence, Data Science & Emerging Technologies",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial_intelligence",
     "data_science",
@@ -1791,7 +1799,11 @@
    "name": "International Conference on Automation, Robotics and Applications 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "automation",
     "robotics",
@@ -2330,7 +2342,9 @@
    "name": "International Conference on Smart Technology, Artificial Intelligence and Computer Engineering",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "smart_technology",
     "artificial_intelligence",
@@ -2785,7 +2799,9 @@
    "name": "9th IEEE Symposium on Computers & Informatics (ISCI) 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial intelligence",
     "machine learning",
@@ -2912,7 +2928,9 @@
    "name": "Encontro Latino-Americano de Inteligência Artificial 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Artificial Intelligence",
     "Machine Learning",
