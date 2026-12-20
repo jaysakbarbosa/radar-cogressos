@@ -1602,7 +1602,9 @@
    "name": "International Conference on Artificial Intelligence, Data Science & Emerging Technologies",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial_intelligence",
     "data_science",
