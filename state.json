@@ -55,7 +55,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "HCI",
@@ -78,7 +79,9 @@
    "name": "Annual Meeting of the Association for Computational Linguistics 2027",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "natural language processing",
     "computational linguistics",
@@ -108,31 +111,6 @@
     "cryptography"
    ],
    "url": "https://mpc-deadlines.github.io"
-  },
-  "acvra2027|main_track|": {
-   "acronym": "ACVRA 2027",
-   "archival": true,
-   "deadline": "2026-12-20",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-22",
-   "id": 196,
-   "indexing": "Springer",
-   "kind": "main_track",
-   "location": "Wuhan, China",
-   "name": "3rd International Conference on Advances in Computer Vision Research and Applications",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "computer vision",
-    "image processing",
-    "pattern recognition"
-   ],
-   "url": "https://callforpaper.org/cfp/call-for-papers-acvra-2027"
   },
   "adsca2027|main_track|": {
    "acronym": "ADSCA 2027",
@@ -1677,32 +1655,6 @@
    ],
    "url": "https://www.conferencealert.com/eventdetail/2734709"
   },
-  "icaies2027|main_track|": {
-   "acronym": "ICAIES 2027",
-   "archival": true,
-   "deadline": "2026-12-20",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 153,
-   "indexing": "IEEE",
-   "kind": "main_track",
-   "location": "online",
-   "name": "ICAIES 2027 – International Conference on Artificial Intelligence and Engineering Systems",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "artificial intelligence",
-    "machine vision",
-    "image processing",
-    "robotics"
-   ],
-   "url": "https://www.instagram.com/p/DgPEMwmkoeG"
-  },
   "icaifes2027|main_track|": {
    "acronym": "ICAIFES 2027",
    "archival": null,
@@ -1787,31 +1739,6 @@
     "Computer Engineering"
    ],
    "url": "https://www.conferencealert.com/eventdetail/2609510"
-  },
-  "icara2027|main_track|": {
-   "acronym": "ICARA 2027",
-   "archival": true,
-   "deadline": "2026-12-20",
-   "deadline_type": "full_paper",
-   "event_date": "2027-02-02",
-   "id": 221,
-   "indexing": "IEEE",
-   "kind": "main_track",
-   "location": null,
-   "name": "International Conference on Automation, Robotics and Applications 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "automation",
-    "robotics",
-    "applications"
-   ],
-   "url": "https://www.linkedin.com/posts/dr-jinan-charafeddine-217b33205_icara2027-ieee-ieeeras-share-7536455340666716160-8xdW"
   },
   "icbet2027|main_track|": {
    "acronym": "ICBET 2027",
@@ -4079,31 +4006,6 @@
     "systems security"
    ],
    "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
-  },
-  "utaustinportugal2026|grant|": {
-   "acronym": "UT Austin Portugal 2026",
-   "archival": null,
-   "deadline": "2026-12-20",
-   "deadline_type": "grant",
-   "event_date": null,
-   "id": 80,
-   "indexing": null,
-   "kind": "grant",
-   "location": "Portugal (various institutions)",
-   "name": "UT Austin Portugal Research Sprint Residencies",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "IA",
-    "ciência de dados",
-    "pesquisa aberta"
-   ],
-   "url": "https://www.fct.pt"
   },
   "vtc2027spring|main_track|": {
    "acronym": "VTC2027‑Spring",
