@@ -103,7 +103,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "security",
@@ -147,7 +148,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "Artificial Intelligence",
@@ -555,7 +557,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "systems",
@@ -808,7 +811,9 @@
    "name": "Chamada de Bolsas de Produtividade do CNPq",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "bolsas",
     "produtividade",
@@ -957,7 +962,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "control",
@@ -2730,7 +2736,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "artificial intelligence",
@@ -2859,7 +2866,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "Artificial Intelligence",
