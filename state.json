@@ -347,7 +347,9 @@
    "name": "COLING 2027 – AIGCTrustDetect Workshop",
    "parent_conference": "COLING 2027",
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "NLP",
@@ -762,7 +764,9 @@
    "name": "7th International Conference on Computer Communication and Artificial Intelligence",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "computer communication",
     "AI",
@@ -1853,7 +1857,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "artificial_intelligence",
@@ -1965,7 +1970,9 @@
    "name": "International Conference on Artificial Intelligence, Data Science & Quantum Computing",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial_intelligence",
     "data_science",
@@ -2159,7 +2166,9 @@
    "name": "AI and Computer Science Conference",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial_intelligence",
     "computer_science",
@@ -2570,7 +2579,9 @@
    "name": "International Conference on Smart Technology, Artificial Intelligence and Computer Engineering",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "smart_technology",
     "artificial_intelligence",
@@ -4501,7 +4512,9 @@
    "name": "2027 Software and Systems Engineering Conference",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "software engineering",
     "systems engineering",
@@ -4564,7 +4577,9 @@
    "name": "SusTech 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "sustainable",
     "technology"
