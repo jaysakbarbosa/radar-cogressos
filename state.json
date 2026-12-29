@@ -41,32 +41,6 @@
    ],
    "url": "https://callforpaper.org/call-for-papers-i-ic-aaier-2027"
   },
-  "achi2027|main_track|": {
-   "acronym": "ACHI 2027",
-   "archival": true,
-   "deadline": "2026-12-28",
-   "deadline_type": "full_paper",
-   "event_date": "2027-04-18",
-   "id": 115,
-   "indexing": "ACM, IEEE",
-   "kind": "main_track",
-   "location": "Lisbon, Portugal",
-   "name": "Advances in Computer-Human Interactions (ACHI) 2027 – The Twentieth International Conference on Advances in Computer-Human Interactions",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "HCI",
-    "games",
-    "medical applications",
-    "agents"
-   ],
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204246&copyownerid=83510"
-  },
   "acl2027|main_track|": {
    "acronym": "ACL 2027",
    "archival": true,
@@ -81,7 +55,8 @@
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "NLP",
@@ -105,7 +80,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "security",
@@ -196,7 +172,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Artificial Intelligence",
@@ -217,7 +194,9 @@
    "name": "AICon 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Artificial Intelligence",
     "Society",
@@ -504,7 +483,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "AI",
@@ -615,7 +595,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "systems",
@@ -1066,7 +1047,9 @@
    "name": "Design, Automation and Test in Europe 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "design automation",
     "test",
@@ -1172,7 +1155,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "control",
@@ -1308,7 +1292,9 @@
    "name": "VII Simpósio Brasileiro de Educação em Computação (EduComp 2027)",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "educação em computação",
     "computação educacional"
@@ -2042,31 +2028,6 @@
     "policy"
    ],
    "url": "https://knowledgesteez.com/call-for-papers-international-conference-on-artificial-intelligence-and-law-icail-submission-deadline-28-january-2027"
-  },
-  "icaimlce2027|main_track|": {
-   "acronym": "ICAIMLCE 2027",
-   "archival": true,
-   "deadline": "2026-12-28",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-24",
-   "id": 200,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Rio de Janeiro, Brazil",
-   "name": "International Conference on Artificial Intelligence, Machine Learning and Computer Engineering 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "artificial intelligence",
-    "machine learning",
-    "computer engineering"
-   ],
-   "url": "https://www.conferencealert.com/eventdetail/2608496"
   },
   "icbet2027|main_track|": {
    "acronym": "ICBET 2027",
@@ -2827,7 +2788,9 @@
    "name": "IGARSS 2027 – IEEE International Geoscience and Remote Sensing Symposium",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Remote Sensing",
     "Computer Vision",
@@ -2869,7 +2832,9 @@
    "name": "International Joint Conference on Artificial Intelligence 2027 – Special Track on AI4Science",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "science",
@@ -2891,7 +2856,9 @@
    "name": "IJCAI 2027 – AI and Health Special Track",
    "parent_conference": "IJCAI 2027",
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "health",
@@ -2954,7 +2921,9 @@
    "name": "IEEE International Conference on Inductive Data Mining (INDIN) 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "data mining",
     "machine learning",
@@ -3104,7 +3073,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "artificial intelligence",
@@ -3128,7 +3098,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "AI",
@@ -3322,7 +3293,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Artificial Intelligence",
@@ -4211,7 +4183,9 @@
    "name": "SENAI Vila Mariana – Curso Livre: Soluções de Inteligência Artificial Generativa utilizando serviços AWS",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "IA generativa",
     "AWS",
@@ -4894,7 +4868,8 @@
    "parent_conference": "WWW 2027",
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "web science",
