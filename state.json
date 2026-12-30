@@ -640,7 +640,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "computer",
@@ -942,7 +943,9 @@
    "name": "Conference on Privacy and Security (ConPro) 2027",
    "parent_conference": "IEEE Symposium on Security and Privacy 2027",
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "security",
     "privacy",
@@ -1187,7 +1190,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "Responsible AI",
@@ -1868,7 +1872,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "artificial_intelligence",
@@ -1892,7 +1897,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "artificial_intelligence",
@@ -2565,7 +2571,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "smart_technology",
@@ -2589,7 +2596,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "smart_technology",
