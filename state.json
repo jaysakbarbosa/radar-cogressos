@@ -468,32 +468,6 @@
    ],
    "url": "https://aime27.aimedicine.info/call-for-papers"
   },
-  "aimh2027|main_track|": {
-   "acronym": "AiMH 2027",
-   "archival": true,
-   "deadline": "2026-12-30",
-   "deadline_type": "extended_abstract",
-   "event_date": "2027-03-23",
-   "id": 69,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Malé, Maldives",
-   "name": "3rd International Conference on AI in Medicine and Healthcare",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "AI",
-    "medicine",
-    "healthcare",
-    "imaging"
-   ],
-   "url": "https://aimh-conference.com"
-  },
   "aiset2027|main_track|": {
    "acronym": "AISET 2027",
    "archival": true,
@@ -855,7 +829,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "bolsas",
@@ -2405,7 +2380,9 @@
    "name": "International Conference on Machine Learning 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "machine learning",
     "artificial intelligence"
