@@ -7,19 +7,19 @@
    "deadline_type": "full_paper",
    "event_date": "2027-04-23",
    "id": 190,
-   "indexing": "IEEE, ACM",
+   "indexing": null,
    "kind": "main_track",
-   "location": "Singapore, Singapore",
-   "name": "International Conference on Automation, AI and Energy Systems",
+   "location": "Singapore",
+   "name": "AAAES 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
     "AI",
-    "automation",
-    "energy systems"
+    "Automation",
+    "Energy Systems"
    ],
-   "url": "https://www.aischolar.com/news/article/academic-conferences-singapore-2027?invite=wiki"
+   "url": "https://www.aischolar.com/news/article/academic-conferences-singapore-2027?invite=inicop"
   },
   "aaier2027|main_track|": {
    "acronym": "AAIER 2027",
@@ -41,17 +41,60 @@
    ],
    "url": "https://callforpaper.org/call-for-papers-i-ic-aaier-2027"
   },
+  "acdsa2027|event|": {
+   "acronym": "ACDSA 2027",
+   "archival": true,
+   "deadline": "2027-02-04",
+   "deadline_type": "registration",
+   "event_date": "2027-02-04",
+   "id": 291,
+   "indexing": "Scopus, IEEE Xplore",
+   "kind": "event",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "13th International Conference on Artificial Intelligence, Computer, Data Sciences and Applications",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Artificial Intelligence",
+    "Data Science",
+    "Computer Applications"
+   ],
+   "url": "https://pt.linkedin.com/posts/gabriel-gomes-de-oliveira-134a51b7_call-for-papers-acdsa-2027-rio-activity-7490368475836772352-mAzQ"
+  },
+  "acdsa2027|main_track|": {
+   "acronym": "ACDSA 2027",
+   "archival": null,
+   "deadline": "2027-09-07",
+   "deadline_type": "full_paper",
+   "event_date": "2027-02-02",
+   "id": 277,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "International Conference on Artificial Intelligence, Computer, Data Sciences and Applications",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Artificial Intelligence",
+    "Computer Science",
+    "Data Sciences",
+    "Applications"
+   ],
+   "url": "https://www.researchtek.com/2026/09/acdsa-2027.html"
+  },
   "acl2027|main_track|": {
    "acronym": "ACL 2027",
    "archival": true,
    "deadline": "2027-01-04",
    "deadline_type": "full_paper",
-   "event_date": "2027-08-20",
+   "event_date": "2027-08-17",
    "id": 86,
-   "indexing": "ACL Anthology, ACM",
+   "indexing": "ACL Anthology, PMLR",
    "kind": "main_track",
    "location": "Kyoto, Japan",
-   "name": "Association for Computational Linguistics 2027",
+   "name": "Annual Meeting of the Association for Computational Linguistics 2027",
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [
@@ -60,35 +103,9 @@
    ],
    "topics": [
     "NLP",
-    "computational linguistics",
-    "language models"
+    "computational linguistics"
    ],
    "url": "https://www.aclweb.org/portal/content/acl-2027-first-call-papers"
-  },
-  "acmtops2026|grant|": {
-   "acronym": "ACM TOPS 2026",
-   "archival": true,
-   "deadline": "2026-12-31",
-   "deadline_type": "grant",
-   "event_date": null,
-   "id": 75,
-   "indexing": "ACM Digital Library",
-   "kind": "grant",
-   "location": "Online",
-   "name": "ACM Transactions on Privacy and Security 2026",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "security",
-    "privacy",
-    "cryptography"
-   ],
-   "url": "https://mpc-deadlines.github.io"
   },
   "acsimaging2027|event|": {
    "acronym": "ACS Imaging 2027",
@@ -111,6 +128,27 @@
    ],
    "url": "https://axial.acs.org/analytical-chemistry/call-for-papers-next-generation-intelligent-medical-imaging"
   },
+  "acsspecialissue2027|event|": {
+   "acronym": "ACS Special Issue 2027",
+   "archival": true,
+   "deadline": "2027-06-01",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 274,
+   "indexing": "ACS",
+   "kind": "event",
+   "location": "Online",
+   "name": "Special Issue – Next-Generation Intelligent Medical Imaging (ACS Publications)",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "Intelligent Imaging",
+    "Precision Healthcare"
+   ],
+   "url": "https://axial.acs.org/analytical-chemistry/call-for-papers-next-generation-intelligent-medical-imaging"
+  },
   "adsca2027|main_track|": {
    "acronym": "ADSCA 2027",
    "archival": true,
@@ -118,19 +156,19 @@
    "deadline_type": "full_paper",
    "event_date": "2027-04-23",
    "id": 189,
-   "indexing": "Springer",
+   "indexing": null,
    "kind": "main_track",
-   "location": "Singapore, Singapore",
-   "name": "Artificial Data Science Conference Asia",
+   "location": "Singapore",
+   "name": "ADSCA 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
     "AI",
-    "data science",
-    "computer applications"
+    "Data Science",
+    "Computer Applications"
    ],
-   "url": "https://www.aischolar.com/news/article/academic-conferences-singapore-2027"
+   "url": "https://www.aischolar.com/news/article/academic-conferences-singapore-2027?invite=inicop"
   },
   "ai4im2027|main_track|": {
    "acronym": "AI4IM 2027",
@@ -139,47 +177,43 @@
    "deadline_type": "full_paper",
    "event_date": null,
    "id": 235,
-   "indexing": "IEEE Xplore",
+   "indexing": "IEEE",
    "kind": "main_track",
-   "location": "online",
-   "name": "AI4IM 2027",
+   "location": "Cox’s Bazar, Bangladesh",
+   "name": "AI4IM 2027 – IEEE International Conference on AI for Measurement",
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "AI-assisted sensors",
     "generative AI",
     "machine learning",
-    "deep learning",
-    "explainability"
+    "measurement uncertainty"
    ],
    "url": "https://ieee-ims.org/post/announcement/ai4im-2027-call-papers"
   },
-  "ai4x2027|main_track|": {
-   "acronym": "AI4X 2027",
+  "aiap2027|main_track|": {
+   "acronym": "AIAP 2027",
    "archival": true,
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-03",
    "deadline_type": "full_paper",
    "event_date": null,
-   "id": 109,
-   "indexing": "Springer",
+   "id": 306,
+   "indexing": null,
    "kind": "main_track",
    "location": "Online",
-   "name": "AI4X 2027",
+   "name": "14th International Conference on Artificial Intelligence and Applications",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
+   "reminded": [],
    "topics": [
-    "Artificial Intelligence",
-    "Machine Learning"
+    "AI",
+    "applications"
    ],
-   "url": "https://ai4x.cc/2027/call-for-papers"
+   "url": "http://wikicfp.com/cfp/servlet/event.showcfp?eventid=185403"
   },
   "aicon2027|event|": {
    "acronym": "AICon 2027",
@@ -206,6 +240,28 @@
    ],
    "url": "https://www.instagram.com/p/Dgm7swaiW37"
   },
+  "aicon2027|workshop|": {
+   "acronym": "AICon 2027",
+   "archival": false,
+   "deadline": "2027-01-12",
+   "deadline_type": "abstract",
+   "event_date": null,
+   "id": 268,
+   "indexing": null,
+   "kind": "workshop",
+   "location": "Malaysia",
+   "name": "AICon 2027 – International Conference on Artificial Intelligence and Society",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "artificial intelligence",
+    "generative AI",
+    "responsible AI",
+    "society"
+   ],
+   "url": "https://www.instagram.com/p/Dgm7swaiW37"
+  },
   "aics2027|main_track|": {
    "acronym": "AI & CS 2027",
    "archival": null,
@@ -219,7 +275,9 @@
    "name": "AI and Computer Science Conference (Round 2)",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial_intelligence",
     "computer_science",
@@ -295,7 +353,7 @@
   "aieng2027|event|": {
    "acronym": "AIEng 2027",
    "archival": false,
-   "deadline": "2027-01-20",
+   "deadline": "2027-02-01",
    "deadline_type": "registration",
    "event_date": "2027-02-01",
    "id": 211,
@@ -320,10 +378,10 @@
    "deadline_type": "full_paper",
    "event_date": null,
    "id": 202,
-   "indexing": "ACL Anthology",
+   "indexing": null,
    "kind": "workshop",
-   "location": "Online",
-   "name": "COLING 2027 – AIGCTrustDetect Workshop",
+   "location": null,
+   "name": "COLING 2027 Workshop AIGCTrustDetect",
    "parent_conference": "COLING 2027",
    "qualis": null,
    "reminded": [
@@ -331,9 +389,8 @@
    ],
    "topics": [
     "AI",
-    "NLP",
-    "Trust",
-    "AIGC"
+    "trust",
+    "generation"
    ],
    "url": "https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/call-for-papers"
   },
@@ -451,20 +508,19 @@
    "deadline_type": "full_paper",
    "event_date": "2027-07-05",
    "id": 2,
-   "indexing": null,
+   "indexing": "Springer",
    "kind": "main_track",
-   "location": "Amsterdam, The Netherlands",
+   "location": "Amsterdam, Netherlands",
    "name": "25th International Conference on Artificial Intelligence in Medicine",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "AI foundations",
-    "multimodal learning",
-    "generative AI",
-    "clinical decision support",
-    "biomedical imaging",
-    "health informatics"
+    "AI",
+    "medicine",
+    "healthcare",
+    "machine learning",
+    "clinical applications"
    ],
    "url": "https://aime27.aimedicine.info/call-for-papers"
   },
@@ -553,30 +609,6 @@
     "sensing"
    ],
    "url": "http://www.ieee-arm.org"
-  },
-  "asset2027|main_track|": {
-   "acronym": "ASSET 2027",
-   "archival": true,
-   "deadline": "2026-12-31",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 110,
-   "indexing": "IEEE",
-   "kind": "main_track",
-   "location": "Online",
-   "name": "International Conference on Advanced Systems and Emergent Technologies",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "systems",
-    "emergent technologies"
-   ],
-   "url": "https://attend.ieee.org/aset/call-for-papers-2"
   },
   "cai2027|main_track|": {
    "acronym": "CAI 2027",
@@ -670,21 +702,22 @@
    "archival": true,
    "deadline": "2027-03-01",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-08-23",
    "id": 21,
-   "indexing": "IEEE",
+   "indexing": "IEEE Xplore",
    "kind": "main_track",
-   "location": null,
-   "name": "IEEE International Conference on Automation Science and Engineering 2027",
+   "location": "Online",
+   "name": "2027 IEEE International Conference on Automation Science and Engineering",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
     "automation",
-    "science",
-    "engineering"
+    "digital twins",
+    "AI-driven industrial automation",
+    "cyber-physical systems"
    ],
-   "url": "https://www.ieee-ras.org/events/category/important-dates"
+   "url": "https://www.ieee-ras.org/event/deadlines-paper-submission-deadline-case-2027-ieee-23rd-international-conference-on-automation-science-and-engineering-case-27972-0"
   },
   "case2027|workshop|case 2027": {
    "acronym": "CASE 2027",
@@ -699,7 +732,9 @@
    "name": "IEEE International Conference on Automation Science and Engineering 2027 (CASE 2027) – Special Sessions",
    "parent_conference": "CASE 2027",
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "automation",
     "industrial systems",
@@ -777,21 +812,42 @@
    "archival": true,
    "deadline": "2027-02-28",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-05-10",
    "id": 197,
-   "indexing": "Springer (LNCS)",
+   "indexing": "Springer LNCS",
    "kind": "workshop",
    "location": "Cairns, Australia",
-   "name": "Visual Computer Track – CGI-AI 2027",
+   "name": "CGI-AI 2027 – Visual Computer Track",
    "parent_conference": "CGI-AI 2027",
-   "qualis": "A2",
+   "qualis": null,
    "reminded": [],
    "topics": [
-    "computer vision",
-    "image processing",
-    "visual computing"
+    "computer graphics",
+    "visual computing",
+    "computer vision"
    ],
    "url": "https://www.cgs-network.org/cgi27/important-dates"
+  },
+  "cisai2027|main_track|": {
+   "acronym": "CISAI 2027",
+   "archival": true,
+   "deadline": "2027-07-02",
+   "deadline_type": "full_paper",
+   "event_date": "2027-09-17",
+   "id": 314,
+   "indexing": "IEEE",
+   "kind": "main_track",
+   "location": "Xi'an, China",
+   "name": "10th International Conference on Computer Information Science and Artificial Intelligence",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "Computer Science",
+    "Information Science"
+   ],
+   "url": "https://www.iccisai.org"
   },
   "cnpqgenderviolence2027|grant|": {
    "acronym": "CNPq Gender Violence 2027",
@@ -865,23 +921,68 @@
   "comit2027|main_track|": {
    "acronym": "COMIT 2027",
    "archival": true,
-   "deadline": "2027-06-06",
+   "deadline": "2027-02-15",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-04-10",
    "id": 266,
-   "indexing": "IEEE",
+   "indexing": "IEEE, ACM",
    "kind": "main_track",
-   "location": "online",
-   "name": "International Conference on Computer Science, Information Technology and Artificial Intelligence",
+   "location": "Copenhagen, Denmark (online option)",
+   "name": "11th International Conference on Computer Science, Information Technology and Artificial Intelligence",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "Computer Science",
-    "Information Technology",
-    "Artificial Intelligence"
+    "Machine Learning",
+    "Artificial Intelligence",
+    "Information Technology"
    ],
-   "url": "https://comit2027.org"
+   "url": "https://comit2027.org/index.php"
+  },
+  "computingconf2027|main_track|": {
+   "acronym": "ComputingConf 2027",
+   "archival": true,
+   "deadline": "2027-01-15",
+   "deadline_type": "full_paper",
+   "event_date": "2027-07-08",
+   "id": 308,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "Online",
+   "name": "15th Computing Conference 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "HPC",
+    "Quantum",
+    "Cloud",
+    "Edge",
+    "Sustainable Computing"
+   ],
+   "url": "https://saiconference.com/Computing/callforpapers"
+  },
+  "conadi2027|event|": {
+   "acronym": "CONA.DI 2027",
+   "archival": false,
+   "deadline": "2027-01-05",
+   "deadline_type": "registration",
+   "event_date": "2027-01-05",
+   "id": 292,
+   "indexing": null,
+   "kind": "event",
+   "location": "Online",
+   "name": "National Conference on Instructional Design (CONA.DI) 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Instructional Design",
+    "AI in Education",
+    "Corporate Training"
+   ],
+   "url": "https://blog.agenciacafeonline.com.br/blog/calendario-eventos-ia-tecnologia-brasil-2026"
   },
   "conbrava2027|main_track|": {
    "acronym": "CONBRAVA 2027",
@@ -914,24 +1015,45 @@
    "id": 262,
    "indexing": "IEEE",
    "kind": "workshop",
-   "location": "Montreal, Canada (co-located with IEEE S&P 2027)",
-   "name": "Conference on Privacy and Security (ConPro) 2027",
+   "location": "Montreal, Canada (co‑located with IEEE S&P 2027)",
+   "name": "Conference on Provenance and Security (ConPro) 2027",
    "parent_conference": "IEEE Symposium on Security and Privacy 2027",
    "qualis": null,
    "reminded": [
     14
    ],
    "topics": [
+    "provenance",
     "security",
     "privacy",
-    "cryptography",
     "forensics"
    ],
    "url": "https://conpro27.ieee-security.org/cfp.html"
   },
+  "ctdtcc2027|event|educomp 2027": {
+   "acronym": "CTD&TCC 2027",
+   "archival": false,
+   "deadline": "2027-01-11",
+   "deadline_type": "full_paper",
+   "event_date": "2027-04-10",
+   "id": 299,
+   "indexing": null,
+   "kind": "event",
+   "location": "online",
+   "name": "CTD&TCC – Concurso de Trabalhos de Doutorado e TCC – EduComp 2027",
+   "parent_conference": "EduComp 2027",
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "doutorado",
+    "trabalho de conclusão de curso",
+    "educação em computação"
+   ],
+   "url": "https://www.instagram.com/educompbr"
+  },
   "ctml2027|main_track|": {
    "acronym": "CTML 2027",
-   "archival": true,
+   "archival": null,
    "deadline": "2027-02-28",
    "deadline_type": "full_paper",
    "event_date": "2027-08-13",
@@ -939,16 +1061,15 @@
    "indexing": null,
    "kind": "main_track",
    "location": "Rio de Janeiro, Brazil",
-   "name": "International Conference on Computational Theory and Machine Learning 2027",
+   "name": "International Conference on Computational Theory and Machine Learning",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "machine learning",
-    "computational theory",
-    "artificial intelligence"
+    "Computational Theory",
+    "Machine Learning"
    ],
-   "url": "https://conference.researchbib.com/view/event/118215?action=viewConferenceSearch&country=br"
+   "url": "https://conference.researchbib.com/view/event/121587?action=viewConferenceSearch&country=br"
   },
   "cui2027|main_track|": {
    "acronym": "CUI 2027",
@@ -978,16 +1099,17 @@
    "deadline_type": "full_paper",
    "event_date": "2027-04-15",
    "id": 248,
-   "indexing": "IEEE",
+   "indexing": null,
    "kind": "main_track",
    "location": "Amsterdam, Netherlands",
-   "name": "Computer Vision Conference 2027",
+   "name": "Computer Vision Conference 2027 – Late Breaking Round",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "computer vision",
-    "image processing",
     "machine learning"
    ],
    "url": "https://saiconference.com/conferences/callforpapers"
@@ -1012,9 +1134,30 @@
    ],
    "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops"
   },
+  "cvpr2027|main_track|": {
+   "acronym": "CVPR 2027",
+   "archival": true,
+   "deadline": "2027-11-16",
+   "deadline_type": "full_paper",
+   "event_date": "2027-06-20",
+   "id": 269,
+   "indexing": "IEEE, CVF",
+   "kind": "main_track",
+   "location": "Seattle, WA, United States",
+   "name": "CVPR 2027 – IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "parent_conference": null,
+   "qualis": "A1",
+   "reminded": [],
+   "topics": [
+    "computer vision",
+    "pattern recognition",
+    "deep learning"
+   ],
+   "url": "https://callforpaper.org/cfp/call-for-papers-cvpr-2027"
+  },
   "date2027|main_track|": {
    "acronym": "DATE 2027",
-   "archival": null,
+   "archival": true,
    "deadline": "2027-01-11",
    "deadline_type": "full_paper",
    "event_date": "2027-03-22",
@@ -1022,21 +1165,19 @@
    "indexing": "IEEE",
    "kind": "main_track",
    "location": "Dresden, Germany",
-   "name": "Design, Automation and Test in Europe 2027",
+   "name": "Design, Automation and Test in Europe",
    "parent_conference": null,
-   "qualis": null,
+   "qualis": "A1",
    "reminded": [
     14
    ],
    "topics": [
     "design automation",
-    "test",
-    "electronic circuits",
-    "systems",
-    "EDA",
-    "AI for EDA"
+    "hardware verification",
+    "embedded systems",
+    "test and measurement"
    ],
-   "url": "https://www.date-conference.com/call-for-papers#Special-Day-Embracing-AI-in-Education-and-Research"
+   "url": "https://www.date-conference.com/call-for-papers"
   },
   "date2027|workshop|": {
    "acronym": "DATE 2027",
@@ -1118,38 +1259,6 @@
    ],
    "url": "https://www.eventineurope.com/blog/calls-for-papers-closing-february-2027"
   },
-  "e2a2027|main_track|": {
-   "acronym": "E2A 2027",
-   "archival": null,
-   "deadline": "2026-12-31",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-20",
-   "id": 156,
-   "indexing": "IEEE",
-   "kind": "main_track",
-   "location": "Silchar, Assam, India",
-   "name": "6th International Conference on Emerging Electronics and Automation 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "control",
-    "robotics",
-    "MEMS",
-    "VLSI",
-    "signal_processing",
-    "image_processing",
-    "communication_systems",
-    "AI",
-    "ML",
-    "DL"
-   ],
-   "url": "https://callforpaper.org/cfp/call-for-papers-e2a-2027"
-  },
   "eairaids2027|main_track|": {
    "acronym": "EAI RAIDS 2027",
    "archival": true,
@@ -1198,23 +1307,21 @@
   "ecai2027|main_track|": {
    "acronym": "ECAI 2027",
    "archival": true,
-   "deadline": "2027-04-14",
+   "deadline": "2027-05-15",
    "deadline_type": "full_paper",
-   "event_date": "2027-10-02",
+   "event_date": "2027-10-15",
    "id": 145,
-   "indexing": "Springer",
+   "indexing": "IEEE, ACM",
    "kind": "main_track",
-   "location": "Athens, Greece",
-   "name": "European Conference on Artificial Intelligence 2027",
+   "location": "online",
+   "name": "European Conference on Artificial Intelligence",
    "parent_conference": null,
-   "qualis": "A1",
+   "qualis": null,
    "reminded": [],
    "topics": [
-    "artificial intelligence",
-    "machine learning",
-    "natural language processing"
+    "Artificial Intelligence"
    ],
-   "url": "https://www.getpaperpilot.com/deadlines/ecai-2027.html"
+   "url": "https://conf-radar.com/c/ECAI/2027"
   },
   "ecio2027|main_track|": {
    "acronym": "ECIO 2027",
@@ -1261,24 +1368,23 @@
   "educomp2027|main_track|": {
    "acronym": "EduComp 2027",
    "archival": true,
-   "deadline": "2027-01-11",
+   "deadline": "2027-01-18",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-04-10",
    "id": 258,
-   "indexing": "SBC",
+   "indexing": "ACM, IEEE",
    "kind": "main_track",
-   "location": "online / Brasil (a definir)",
+   "location": "online",
    "name": "VII Simpósio Brasileiro de Educação em Computação (EduComp 2027)",
    "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14
-   ],
+   "qualis": "A2",
+   "reminded": [],
    "topics": [
     "educação em computação",
-    "computação educacional"
+    "ensino de programação",
+    "tecnologia educacional"
    ],
-   "url": "https://educomp.sbc.org.br/2027/"
+   "url": "https://conferenc.in/educomp2027"
   },
   "educomp2027|workshop|educomp 2027": {
    "acronym": "EduComp 2027",
@@ -1320,6 +1426,69 @@
     "Clinical AI"
    ],
    "url": "https://mie2027.efmi.org/call-for-papers"
+  },
+  "ehra2027|event|": {
+   "acronym": "EHRA 2027",
+   "archival": null,
+   "deadline": "2027-01-12",
+   "deadline_type": "grant",
+   "event_date": "2027-04-11",
+   "id": 270,
+   "indexing": null,
+   "kind": "event",
+   "location": "Helsinki, Finland (online)",
+   "name": "EHRA 2027 Innovation Competition – AI and Digital Medicine in Clinical EP",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "Digital Medicine",
+    "Electrophysiology"
+   ],
+   "url": "https://www.escardio.org/events/congresses/ehra-congress/call-for-science/innovation"
+  },
+  "embc2027cardiopulmonaryworkshop|workshop|embc 2027": {
+   "acronym": "EMBC 2027 – Cardiopulmonary Workshop",
+   "archival": true,
+   "deadline": "2027-03-31",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 298,
+   "indexing": "IEEE",
+   "kind": "workshop",
+   "location": "Online / Various (conference venues to be announced)",
+   "name": "Cardiopulmonary Systems and Physiology – Information Based Engineering Workshop (EMBC 2027)",
+   "parent_conference": "EMBC 2027",
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "cardiopulmonary modeling",
+    "physiology informatics",
+    "computational health"
+   ],
+   "url": "https://embc.embs.org/2027/wp-content/uploads/sites/126/2026/09/EMBC-2027-CFP-v1_17-Sep.pdf"
+  },
+  "embc2027imagingworkshop|workshop|embc 2027": {
+   "acronym": "EMBC 2027 – Imaging Workshop",
+   "archival": true,
+   "deadline": "2027-01-24",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 297,
+   "indexing": "IEEE",
+   "kind": "workshop",
+   "location": "Online / Various (conference venues to be announced)",
+   "name": "Biomedical Imaging and Image Processing Workshop (EMBC 2027)",
+   "parent_conference": "EMBC 2027",
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "medical imaging",
+    "image processing",
+    "computer vision in health"
+   ],
+   "url": "https://embc.embs.org/2027/wp-content/uploads/sites/126/2026/09/EMBC-2027-CFP-v1_17-Sep.pdf"
   },
   "embc2027workshopproposals|workshop|embc 2027": {
    "acronym": "EMBC 2027 Workshop Proposals",
@@ -1367,41 +1536,42 @@
   "embc2027|main_track|": {
    "acronym": "EMBC 2027",
    "archival": true,
-   "deadline": "2027-02-28",
+   "deadline": "2027-01-24",
    "deadline_type": "full_paper",
-   "event_date": "2027-07-11",
+   "event_date": null,
    "id": 87,
    "indexing": "IEEE",
    "kind": "main_track",
-   "location": "Singapore, Singapore",
-   "name": "IEEE Engineering in Medicine and Biology Conference 2027",
+   "location": "Online / Various (conference venues to be announced)",
+   "name": "49th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC 2027)",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
     "biomedical engineering",
-    "medical imaging",
-    "bioelectronics"
+    "medical informatics",
+    "health computing"
    ],
-   "url": "https://embc.embs.org/2027/papers"
+   "url": "https://embc.embs.org/2027/wp-content/uploads/sites/126/2026/09/EMBC-2027-CFP-v1_17-Sep.pdf"
   },
   "embc2027|workshop|embc 2027": {
    "acronym": "EMBC 2027",
-   "archival": null,
-   "deadline": "2027-01-24",
-   "deadline_type": "proposal",
-   "event_date": "2027-07-11",
+   "archival": true,
+   "deadline": "2027-02-28",
+   "deadline_type": "full_paper",
+   "event_date": null,
    "id": 203,
-   "indexing": null,
+   "indexing": "IEEE",
    "kind": "workshop",
-   "location": "Singapore, Singapore",
-   "name": "IEEE Engineering in Medicine and Biology Conference 2027 Workshop Proposals",
+   "location": "Online / Various (EMBC 2027)",
+   "name": "EMBC 2027 Workshops and Mini Symposium Proposals",
    "parent_conference": "EMBC 2027",
    "qualis": null,
    "reminded": [],
    "topics": [
-    "workshop",
-    "biomedical engineering"
+    "biomedical engineering",
+    "signal processing",
+    "medical devices"
    ],
    "url": "https://embc.embs.org/2027/papers"
   },
@@ -1450,23 +1620,23 @@
   "emnlp2027|main_track|": {
    "acronym": "EMNLP 2027",
    "archival": true,
-   "deadline": "2027-05-24",
+   "deadline": "2027-04-05",
    "deadline_type": "full_paper",
-   "event_date": "2027-10-24",
+   "event_date": "2027-11-02",
    "id": 256,
-   "indexing": "ACL",
+   "indexing": "ACL Anthology, OpenReview",
    "kind": "main_track",
-   "location": "Riviera Maya, Mexico",
-   "name": "Conference on Empirical Methods in Natural Language Processing",
+   "location": "Barceló Maya Riviera, Mexico",
+   "name": "Conference on Empirical Methods in Natural Language Processing 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "natural language processing",
-    "computational linguistics",
-    "machine learning"
+    "NLP",
+    "Machine Learning",
+    "Computational Linguistics"
    ],
-   "url": "https://qrsntu.org/service/venues/emnlp-2027"
+   "url": "https://events.prompt20.com/events/emnlp-2027"
   },
   "eras2027|main_track|": {
    "acronym": "ERAS 2027",
@@ -1487,6 +1657,27 @@
     "reliability"
    ],
    "url": "https://www.ieee-ras.org/events/category/important-dates"
+  },
+  "erasmusmundus2027|grant|": {
+   "acronym": "Erasmus Mundus 2027",
+   "archival": null,
+   "deadline": "2027-03-12",
+   "deadline_type": "grant",
+   "event_date": null,
+   "id": 294,
+   "indexing": null,
+   "kind": "grant",
+   "location": "Montevideo, Uruguay (online presentation)",
+   "name": "Erasmus Mundus Scholarship – Governance of Data for a Digital Future",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Data Governance",
+    "Artificial Intelligence",
+    "Digital Inclusion"
+   ],
+   "url": "https://utec.edu.uy/pt/estudantes/oportunidades-no-exterior/curso-gratuito-para-os-selecionados-governanca-de-dados-para-um-futuro-digital-e-inclusivo-com-ia"
   },
   "erasmusmundusdatagovernance2027|grant|": {
    "acronym": "Erasmus Mundus Data Governance 2027",
@@ -1530,6 +1721,27 @@
    ],
    "url": "https://attend.ieee.org/eurocon-2027/call-for-papers"
   },
+  "eusipco2027|main_track|": {
+   "acronym": "EUSIPCO 2027",
+   "archival": true,
+   "deadline": "2027-02-06",
+   "deadline_type": "full_paper",
+   "event_date": "2027-08-30",
+   "id": 304,
+   "indexing": "IEEE",
+   "kind": "main_track",
+   "location": "Darmstadt, Germany",
+   "name": "European Signal Processing Conference (EUSIPCO 2027)",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "signal processing",
+    "image processing",
+    "video processing"
+   ],
+   "url": "https://signalprocessingsociety.org/index.php/our-story/news-updates?page=1"
+  },
   "ftc2027|main_track|": {
    "acronym": "FTC 2027",
    "archival": true,
@@ -1540,18 +1752,41 @@
    "indexing": "IEEE",
    "kind": "main_track",
    "location": "Nice, France",
-   "name": "Future Technologies Conference (FTC) 2027",
+   "name": "12th Future Technologies Conference 2027 (FTC)",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "future technologies",
     "AI",
     "IoT",
-    "big data",
-    "cloud"
+    "blockchain",
+    "quantum computing"
    ],
    "url": "https://saiconference.com/conferences/callforpapers"
+  },
+  "giscience2027|main_track|": {
+   "acronym": "GIScience 2027",
+   "archival": true,
+   "deadline": "2027-01-29",
+   "deadline_type": "full_paper",
+   "event_date": "2027-06-15",
+   "id": 279,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "Online",
+   "name": "GIScience 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "geospatial data",
+    "machine learning",
+    "data mining"
+   ],
+   "url": "https://geods.github.io/GIScience2027"
   },
   "gitexailatam2027|event|": {
    "acronym": "GITEX AI LATAM 2027",
@@ -1573,6 +1808,26 @@
     "investment"
    ],
    "url": "https://rafoit.com.br/blog/eventos-de-tecnologia-e-ia-2027"
+  },
+  "gitexlatam2027|event|": {
+   "acronym": "GITEX LATAM 2027",
+   "archival": null,
+   "deadline": "2027-03-16",
+   "deadline_type": "registration",
+   "event_date": "2027-03-16",
+   "id": 285,
+   "indexing": null,
+   "kind": "event",
+   "location": "São Paulo, Brasil",
+   "name": "GITEX LATAM 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "tecnologia",
+    "inteligência artificial"
+   ],
+   "url": "https://ebdicorp.com.br/maiores-eventos-de-tecnologia-do-brasil"
   },
   "gitma2027|main_track|": {
    "acronym": "GITMA 2027",
@@ -1610,7 +1865,9 @@
    "name": "GLOCER 2027 – International Conference on Global Computing and Emerging Research",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "distributed systems",
     "cloud computing",
@@ -1823,7 +2080,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "artificial_intelligence",
@@ -1859,28 +2117,24 @@
   },
   "icaidset2027|main_track|": {
    "acronym": "ICAIDSET 2027",
-   "archival": null,
-   "deadline": "2027-01-01",
+   "archival": true,
+   "deadline": "2027-01-03",
    "deadline_type": "full_paper",
-   "event_date": "2027-01-28",
+   "event_date": "2027-01-30",
    "id": 138,
    "indexing": null,
    "kind": "main_track",
-   "location": "Riyadh, Saudi Arabia",
+   "location": "Jakarta, Indonesia",
    "name": "International Conference on Artificial Intelligence, Data Science & Emerging Technologies",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
+   "reminded": [],
    "topics": [
-    "artificial_intelligence",
-    "data_science",
-    "emerging_technologies"
+    "AI",
+    "data science",
+    "emerging technologies"
    ],
-   "url": "https://www.conferencealert.com/eventdetail/2616174"
+   "url": "https://www.conferencealert.com/eventdetail/2616198"
   },
   "icaidsetchengdu2027|main_track|": {
    "acronym": "ICAIDSET Chengdu 2027",
@@ -1926,30 +2180,48 @@
   },
   "icaidsqc2027|main_track|": {
    "acronym": "ICAIDSQC 2027",
-   "archival": null,
-   "deadline": "2027-01-10",
+   "archival": true,
+   "deadline": "2027-07-20",
    "deadline_type": "full_paper",
-   "event_date": "2027-01-30",
+   "event_date": "2027-08-19",
    "id": 231,
    "indexing": null,
    "kind": "main_track",
-   "location": "Hyderabad, Telangana, India",
+   "location": "Kuala Lumpur, Malaysia",
    "name": "International Conference on Artificial Intelligence, Data Science & Quantum Computing",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [
-    14
-   ],
+   "reminded": [],
    "topics": [
-    "artificial_intelligence",
-    "data_science",
-    "quantum_computing"
+    "AI",
+    "Data Science",
+    "Quantum Computing"
    ],
-   "url": "https://www.conferencealert.com/eventdetail/2634613"
+   "url": "https://www.conferencealert.com/eventdetail/2734709"
+  },
+  "icaies2027|main_track|": {
+   "acronym": "ICAIES 2027",
+   "archival": null,
+   "deadline": "2027-01-20",
+   "deadline_type": "full_paper",
+   "event_date": "2027-03-05",
+   "id": 275,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "International Conference on Artificial Intelligence for Engineering Systems",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "Engineering Systems"
+   ],
+   "url": "https://conference.researchbib.com/view/event/121587?action=viewConferenceSearch&country=br"
   },
   "icaifes2027|main_track|": {
    "acronym": "ICAIFES 2027",
-   "archival": null,
+   "archival": true,
    "deadline": "2027-01-20",
    "deadline_type": "full_paper",
    "event_date": "2027-02-16",
@@ -1962,8 +2234,8 @@
    "qualis": null,
    "reminded": [],
    "topics": [
-    "artificial_intelligence",
-    "future_engineering_systems"
+    "AI",
+    "future engineering"
    ],
    "url": "https://www.conferencealert.com/eventdetail/2779286"
   },
@@ -2010,6 +2282,27 @@
    ],
    "url": "https://knowledgesteez.com/call-for-papers-international-conference-on-artificial-intelligence-and-law-icail-submission-deadline-28-january-2027"
   },
+  "icaimlce2027|main_track|": {
+   "acronym": "ICAIMLCE 2027",
+   "archival": null,
+   "deadline": "2027-05-18",
+   "deadline_type": "full_paper",
+   "event_date": "2027-06-14",
+   "id": 276,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "São Paulo, Brazil",
+   "name": "International Conference on Artificial Intelligence, Machine Learning and Computer Engineering",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Computer Engineering"
+   ],
+   "url": "https://www.conferencealert.com/eventdetail/2609627"
+  },
   "icbet2027|main_track|": {
    "acronym": "ICBET 2027",
    "archival": true,
@@ -2045,7 +2338,9 @@
    "name": "IEEE International Conference on Communications 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "communications",
     "networking",
@@ -2162,45 +2457,67 @@
   },
   "iccsis2027|main_track|": {
    "acronym": "ICCSIS 2027",
-   "archival": true,
+   "archival": null,
    "deadline": "2027-06-02",
    "deadline_type": "abstract",
    "event_date": "2027-06-29",
    "id": 187,
-   "indexing": "IEEE",
+   "indexing": null,
    "kind": "main_track",
    "location": "Beijing, China",
-   "name": "International conference on Computer Science and Intelligence Systems",
+   "name": "International Conference on Computer Science and Intelligence Systems",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "AI",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Science"
+   ],
+   "url": "https://www.allinternationalconference.com/event-iccsis-beijing-cn-202706-2457153"
+  },
+  "iccsis2027|workshop|": {
+   "acronym": "ICCSIS 2027",
+   "archival": true,
+   "deadline": "2027-03-24",
+   "deadline_type": "abstract",
+   "event_date": "2027-04-20",
+   "id": 310,
+   "indexing": null,
+   "kind": "workshop",
+   "location": "San Diego, USA",
+   "name": "International Conference on Computer Science and Intelligence Systems",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Artificial Intelligence",
     "Machine Learning",
     "Deep Learning"
    ],
-   "url": "https://www.allinternationalconference.com/event-iccsis-beijing-cn-202706-2457153"
+   "url": "https://www.allinternationalconference.com/event-iccsis-san-diego-us-202704-2447547"
   },
   "iccv2027|main_track|": {
    "acronym": "ICCV 2027",
    "archival": true,
-   "deadline": "2027-03-05",
+   "deadline": "2027-03-11",
    "deadline_type": "full_paper",
-   "event_date": "2027-10-22",
+   "event_date": null,
    "id": 85,
-   "indexing": "IEEE, CVF",
+   "indexing": "IEEE, DBLP",
    "kind": "main_track",
-   "location": "Hong Kong, China",
-   "name": "International Conference on Computer Vision 2027",
+   "location": null,
+   "name": "IEEE/CVF International Conference on Computer Vision 2027",
    "parent_conference": null,
-   "qualis": null,
+   "qualis": "A1",
    "reminded": [],
    "topics": [
     "computer vision",
-    "pattern recognition",
+    "image analysis",
     "deep learning"
    ],
-   "url": "https://qai.io/events/0b2b1789-339e-4301-93af-62a50b11774e"
+   "url": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
   },
   "icdm2027|main_track|": {
    "acronym": "ICDM 2027",
@@ -2246,7 +2563,7 @@
   },
   "icip2027|main_track|": {
    "acronym": "ICIP 2027",
-   "archival": true,
+   "archival": null,
    "deadline": "2027-03-31",
    "deadline_type": "full_paper",
    "event_date": "2027-11-29",
@@ -2263,26 +2580,49 @@
     "computer vision",
     "signal processing"
    ],
-   "url": "https://www.getpaperpilot.com/deadlines/icip-2027.html"
+   "url": "https://researchguru.ai/conferences/icip"
+  },
+  "icit2027|main_track|": {
+   "acronym": "ICIT 2027",
+   "archival": true,
+   "deadline": "2027-04-15",
+   "deadline_type": "full_paper",
+   "event_date": "2027-08-11",
+   "id": 280,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "Amman, Jordan",
+   "name": "International Conference on Information Technology (ICIT) 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "applied technologies",
+    "AI",
+    "data mining",
+    "security"
+   ],
+   "url": "https://www.linkedin.com/posts/mamoun-dmour-98271035_icit-2027-call-for-papers-the-2027-13th-activity-7533920668841791489-_gU7"
   },
   "iclr2027workshop|workshop|iclr 2027": {
    "acronym": "ICLR 2027 Workshop",
    "archival": true,
    "deadline": "2027-02-01",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-04-29",
    "id": 83,
-   "indexing": "OpenReview",
+   "indexing": "OpenReview, PMLR",
    "kind": "workshop",
-   "location": "online",
+   "location": "San Francisco, California, USA (online submission)",
    "name": "ICLR 2027 Workshop Contributions",
    "parent_conference": "ICLR 2027",
    "qualis": "A1",
    "reminded": [],
    "topics": [
-    "machine learning",
-    "deep learning",
-    "workshop"
+    "representation learning",
+    "generative models",
+    "fairness",
+    "efficiency"
    ],
    "url": "https://iclr.cc/Conferences/2027/WorkshopGuidelines"
   },
@@ -2371,40 +2711,42 @@
    "acronym": "ICML 2027",
    "archival": true,
    "deadline": "2027-01-14",
-   "deadline_type": "full_paper",
-   "event_date": "2027-07-31",
+   "deadline_type": "abstract",
+   "event_date": null,
    "id": 8,
-   "indexing": null,
+   "indexing": "PMLR",
    "kind": "main_track",
-   "location": "Rio de Janeiro, Brazil",
-   "name": "International Conference on Machine Learning 2027",
+   "location": "Online",
+   "name": "International Conference on Machine Learning",
    "parent_conference": null,
    "qualis": null,
    "reminded": [
     14
    ],
    "topics": [
-    "machine learning",
-    "artificial intelligence"
+    "machine learning"
    ],
-   "url": "https://scholarwiseafrica.com/opportunities/icml-2027-call-for-papers"
+   "url": "https://reviewpaper.ai/deadlines/month/2027-01"
   },
   "icmla2027|main_track|": {
    "acronym": "ICMLA 2027",
    "archival": true,
    "deadline": "2027-05-15",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-12-14",
    "id": 126,
    "indexing": "IEEE",
    "kind": "main_track",
-   "location": null,
+   "location": "Miami, USA",
    "name": "International Conference on Machine Learning and Applications",
    "parent_conference": null,
-   "qualis": null,
+   "qualis": "C",
    "reminded": [],
-   "topics": [],
-   "url": "https://www.icmla-conference.org/icmla27/callforpapers.html"
+   "topics": [
+    "Machine Learning",
+    "Applications"
+   ],
+   "url": "https://www.confjournal.fyi/conference-deadlines-2027.html"
   },
   "icmlc2027|main_track|": {
    "acronym": "ICMLC 2027",
@@ -2603,16 +2945,38 @@
    ],
    "url": "https://premc.org/doc/ICT2027/ICT_ECT_2027_CFP.pdf"
   },
+  "ieeearm2027|main_track|": {
+   "acronym": "IEEE ARM 2027",
+   "archival": true,
+   "deadline": "2027-02-28",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 305,
+   "indexing": "IEEE",
+   "kind": "main_track",
+   "location": "Uppsala, Sweden",
+   "name": "IEEE Advanced Robotics and Mechatronics 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "robotics",
+    "mechatronics",
+    "automation",
+    "sensing"
+   ],
+   "url": "http://www.ieee-arm.org"
+  },
   "ieeecec2027|main_track|": {
    "acronym": "IEEE CEC 2027",
    "archival": true,
    "deadline": "2027-02-28",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-07-10",
    "id": 229,
    "indexing": "IEEE",
    "kind": "main_track",
-   "location": null,
+   "location": "TBD",
    "name": "IEEE Congress on Evolutionary Computation",
    "parent_conference": null,
    "qualis": null,
@@ -2705,15 +3069,14 @@
    "location": "Ho Chi Minh City, Vietnam",
    "name": "IEEE International Conference on Systems, Man, and Cybernetics",
    "parent_conference": null,
-   "qualis": "A1",
+   "qualis": null,
    "reminded": [],
    "topics": [
     "systems",
     "man",
     "cybernetics",
     "control",
-    "automation",
-    "AI"
+    "automation"
    ],
    "url": "https://www.ieee-smc2027.org"
   },
@@ -2744,18 +3107,18 @@
    "archival": true,
    "deadline": "2027-03-31",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-10-22",
    "id": 236,
    "indexing": "IEEE",
    "kind": "main_track",
    "location": "Online",
-   "name": "IEEE VIS 2027 – Papers Call for Participation",
+   "name": "IEEE Visualization Conference 2027 (IEEE VIS 2027)",
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [],
    "topics": [
     "visualization",
-    "computer vision",
+    "visual analytics",
     "human-computer interaction"
    ],
    "url": "https://ieeevis.org/year/2027/info/call-participation/call-for-participation"
@@ -2769,17 +3132,17 @@
    "id": 242,
    "indexing": "IEEE Xplore",
    "kind": "main_track",
-   "location": "Reykjavík, Iceland",
-   "name": "IGARSS 2027 – IEEE International Geoscience and Remote Sensing Symposium",
+   "location": "Reykjavik, Iceland",
+   "name": "International Geoscience and Remote Sensing Symposium (IGARSS) 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [
     14
    ],
    "topics": [
-    "Remote Sensing",
-    "Computer Vision",
-    "Machine Learning"
+    "remote sensing",
+    "image processing",
+    "machine learning"
    ],
    "url": "https://pulakeshpradhan.github.io/social/2027-07_igarss-2027-call-for-papers.pdf"
   },
@@ -2807,53 +3170,48 @@
   "ijcai2027|main_track|": {
    "acronym": "IJCAI 2027",
    "archival": true,
-   "deadline": "2027-01-11",
-   "deadline_type": "full_paper",
-   "event_date": null,
+   "deadline": "2027-01-04",
+   "deadline_type": "abstract",
+   "event_date": "2027-08-07",
    "id": 20,
-   "indexing": "IEEE, ACM, PMLR",
+   "indexing": "IJCAI Proceedings",
    "kind": "main_track",
-   "location": null,
-   "name": "International Joint Conference on Artificial Intelligence 2027 – Special Track on AI4Science",
+   "location": "Kyoto, Japan",
+   "name": "International Joint Conference on Artificial Intelligence",
    "parent_conference": null,
-   "qualis": "A1",
-   "reminded": [
-    14
-   ],
+   "qualis": null,
+   "reminded": [],
    "topics": [
-    "AI",
-    "science",
-    "diversity",
-    "machine learning"
+    "AI"
    ],
-   "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science"
+   "url": "https://reviewpaper.ai/deadlines/month/2027-01"
   },
   "ijcai2027|workshop|ijcai 2027": {
    "acronym": "IJCAI 2027",
    "archival": true,
    "deadline": "2027-01-11",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-08-19",
    "id": 105,
    "indexing": "IEEE, ACM",
    "kind": "workshop",
    "location": "Kyoto, Japan",
    "name": "IJCAI 2027 – AI and Health Special Track",
    "parent_conference": "IJCAI 2027",
-   "qualis": "A1",
+   "qualis": null,
    "reminded": [
     14
    ],
    "topics": [
     "AI",
-    "health",
-    "medical imaging"
+    "Health",
+    "Medical Imaging"
    ],
    "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health"
   },
   "ijcb2027|main_track|": {
    "acronym": "IJCB 2027",
-   "archival": true,
+   "archival": null,
    "deadline": "2027-04-09",
    "deadline_type": "full_paper",
    "event_date": null,
@@ -2861,16 +3219,16 @@
    "indexing": "IEEE, IAPR",
    "kind": "main_track",
    "location": null,
-   "name": "International Joint Conference on Biometrics",
+   "name": "IEEE/IAPR International Joint Conference on Biometrics",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
     "biometrics",
-    "pattern recognition",
-    "security"
+    "security",
+    "pattern recognition"
    ],
-   "url": "https://www.beri.net/events/ijcb-2027"
+   "url": "https://www.getpaperpilot.com/deadlines/ijcb-2027.html"
   },
   "ijcnn2027|main_track|": {
    "acronym": "IJCNN 2027",
@@ -2884,14 +3242,14 @@
    "location": "Cape Town, South Africa",
    "name": "International Joint Conference on Neural Networks 2027",
    "parent_conference": null,
-   "qualis": null,
+   "qualis": "A1",
    "reminded": [],
    "topics": [
     "neural networks",
     "deep learning",
-    "AI"
+    "machine learning"
    ],
-   "url": "https://www.opencurious.com/ai-conference-deadlines/ijcnn-2027"
+   "url": "https://ijcnn.org/2027/call-for-papers"
   },
   "indin2027|main_track|": {
    "acronym": "INDIN 2027",
@@ -2929,7 +3287,9 @@
    "name": "13th Intelligent Systems Conference 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial intelligence",
     "machine learning",
@@ -2958,6 +3318,26 @@
    ],
    "url": "https://researchguru.ai/conferences/interact"
   },
+  "intercomnorte2027|event|": {
+   "acronym": "Intercom Norte 2027",
+   "archival": false,
+   "deadline": "2027-02-07",
+   "deadline_type": "full_paper",
+   "event_date": "2027-04-26",
+   "id": 302,
+   "indexing": null,
+   "kind": "event",
+   "location": "online",
+   "name": "Portal Intercom – Congresso Regional Norte 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "computação regional",
+    "grupos de trabalho"
+   ],
+   "url": "https://portalintercom.org.br/congressos-regionais-2027/norte-2027/calendario"
+  },
   "interspeech2027|main_track|": {
    "acronym": "InterSpeech 2027",
    "archival": true,
@@ -2974,7 +3354,7 @@
    "reminded": [],
    "topics": [
     "Speech Communication",
-    "AI"
+    "Audio Processing"
    ],
    "url": "https://www.confjournal.fyi/conference-deadlines-2027.html"
   },
@@ -2983,22 +3363,20 @@
    "archival": true,
    "deadline": "2027-03-01",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-09-27",
    "id": 53,
    "indexing": "IEEE",
    "kind": "main_track",
-   "location": "Online (to be announced)",
-   "name": "2027 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+   "location": "Florence, Italy",
+   "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "robotics",
-    "autonomous systems",
-    "intelligent robots",
-    "navigation"
+    "Robotics",
+    "Intelligent Systems"
    ],
-   "url": "https://www.ieee-ras.org?p=27404"
+   "url": "https://www.confjournal.fyi/conference-deadlines-2027.html"
   },
   "isbi2027|main_track|": {
    "acronym": "ISBI 2027",
@@ -3012,14 +3390,14 @@
    "location": "Lausanne, Switzerland",
    "name": "IEEE International Symposium on Biomedical Imaging 2027",
    "parent_conference": null,
-   "qualis": null,
+   "qualis": "A1",
    "reminded": [],
    "topics": [
     "biomedical imaging",
-    "signal processing",
-    "medical image analysis"
+    "image analysis",
+    "signal processing"
    ],
-   "url": "https://www.beri.net/events/isbi-2027"
+   "url": "https://pubrica.com/insights/calls-and-conferences/2027-ieee-24th-international-symposium-on-biomedical-imaging-isbi-2027"
   },
   "iscas2027|main_track|": {
    "acronym": "ISCAS 2027",
@@ -3043,55 +3421,46 @@
    ],
    "url": "https://2027.ieee-iscas.org/call-for-papers"
   },
-  "isci2027|main_track|": {
-   "acronym": "ISCI 2027",
+  "ismar2027|main_track|": {
+   "acronym": "ISMAR 2027",
    "archival": true,
-   "deadline": "2026-12-31",
-   "deadline_type": "full_paper",
-   "event_date": "2027-08-21",
-   "id": 195,
-   "indexing": "IEEE Xplore",
-   "kind": "main_track",
-   "location": "Kuala Lumpur, Malaysia",
-   "name": "9th IEEE Symposium on Computers & Informatics (ISCI) 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "artificial intelligence",
-    "machine learning",
-    "computer networks"
-   ],
-   "url": "https://callforpaper.org/cfp/call-for-papers-isci-2027"
-  },
-  "isiea2027|main_track|": {
-   "acronym": "ISIEA 2027",
-   "archival": true,
-   "deadline": "2026-12-31",
+   "deadline": "2027-03-15",
    "deadline_type": "full_paper",
    "event_date": null,
-   "id": 251,
+   "id": 283,
    "indexing": "IEEE",
    "kind": "main_track",
-   "location": "Kuala Lumpur, Malaysia",
-   "name": "International Symposium on Industrial Electronics and Applications (ISIEA) 2027",
+   "location": "Online",
+   "name": "IEEE International Symposium on Mixed and Augmented Reality 2027 (ISMAR)",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
+   "reminded": [],
    "topics": [
-    "AI",
-    "robotics",
-    "industrial electronics"
+    "mixed reality",
+    "augmented reality",
+    "virtual reality"
    ],
-   "url": "https://www.facebook.com/fb-answers/rss-2027-call-for-papers"
+   "url": "https://www.ieeeismar.net/2027/call-for-papers"
+  },
+  "ismb2027|main_track|": {
+   "acronym": "ISMB 2027",
+   "archival": true,
+   "deadline": "2027-01-14",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 309,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "Online",
+   "name": "Intelligent Systems for Molecular Biology",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "bioinformatics",
+    "computational biology"
+   ],
+   "url": "https://reviewpaper.ai/deadlines/month/2027-01"
   },
   "issre2027|main_track|": {
    "acronym": "ISSRE 2027",
@@ -3113,6 +3482,27 @@
     "dependability"
    ],
    "url": "https://www.linkedin.com/posts/issre-conference_issre2027-softwarereliability-softwareengineering-activity-7528773922528575489-TrZF"
+  },
+  "iv2027|main_track|": {
+   "acronym": "IV 2027",
+   "archival": true,
+   "deadline": "2027-03-15",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 284,
+   "indexing": "IEEE",
+   "kind": "main_track",
+   "location": "Online",
+   "name": "IEEE International Conference on Intelligent Vehicles 2027 (IV)",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "autonomous vehicles",
+    "intelligent transportation",
+    "robotics"
+   ],
+   "url": "https://ieee-iv.org/2027/contributions/call-for-industry-papers"
   },
   "iv2027|workshop|": {
    "acronym": "IV 2027",
@@ -3241,6 +3631,48 @@
    ],
    "url": "https://www.linkedin.com/posts/laurel-gao-a99582315_medicalimaging-artificialintelligence-activity-7496038741484924929-Ljyk"
   },
+  "jcmspecialissue2027|event|": {
+   "acronym": "JCM Special Issue 2027",
+   "archival": true,
+   "deadline": "2027-06-17",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 273,
+   "indexing": "MDPI",
+   "kind": "event",
+   "location": "Online",
+   "name": "Special Issue – AI in Medical Imaging (Journal of Clinical Medicine)",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "Medical Imaging",
+    "Clinical Applications"
+   ],
+   "url": "https://www.linkedin.com/posts/laurel-gao-a99582315_medicalimaging-artificialintelligence-activity-7496038741484924929-Ljyk"
+  },
+  "kdd2027datasetsbenchmarks|workshop|kdd 2027": {
+   "acronym": "KDD 2027 Datasets & Benchmarks",
+   "archival": true,
+   "deadline": "2027-01-25",
+   "deadline_type": "full_paper",
+   "event_date": "2027-08-01",
+   "id": 296,
+   "indexing": "ACM Digital Library",
+   "kind": "workshop",
+   "location": "San Jose, USA",
+   "name": "KDD 2027 Datasets and Benchmarks Track – Second Cycle",
+   "parent_conference": "KDD 2027",
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Datasets",
+    "Benchmarks",
+    "Data Science"
+   ],
+   "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers"
+  },
   "kdd2027|main_track|": {
    "acronym": "KDD 2027",
    "archival": true,
@@ -3263,51 +3695,25 @@
    ],
    "url": "https://kdd2027.kdd.org/research-track-call-papers"
   },
-  "khipu2027|event|": {
-   "acronym": "KHIPU 2027",
-   "archival": false,
-   "deadline": "2026-12-31",
-   "deadline_type": "registration",
-   "event_date": "2027-04-05",
-   "id": 212,
-   "indexing": null,
-   "kind": "event",
-   "location": "São Paulo, Brazil",
-   "name": "Encontro Latino-Americano de Inteligência Artificial 2027",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Data Science"
-   ],
-   "url": "https://www.poli.usp.br/en/eventos/usp-recebera-encontro-latino-americano-de-inteligencia-artificial-de-2027"
-  },
   "kr2027|main_track|": {
    "acronym": "KR 2027",
    "archival": true,
    "deadline": "2027-04-23",
-   "deadline_type": "full_paper",
+   "deadline_type": "abstract",
    "event_date": null,
    "id": 230,
    "indexing": "ACM",
    "kind": "main_track",
-   "location": "Location not specified (official site pending)",
+   "location": "Online",
    "name": "International Conference on Principles of Knowledge Representation and Reasoning",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "knowledge representation",
-    "reasoning",
-    "AI"
+    "Knowledge Representation",
+    "Reasoning"
    ],
-   "url": "https://www.confjournal.fyi/conference-deadlines-2027.html"
+   "url": "https://reviewpaper.ai/deadlines/month/2027-04"
   },
   "kyotoconf2027|main_track|": {
    "acronym": "KyotoConf 2027",
@@ -3360,15 +3766,17 @@
    "id": 5,
    "indexing": "IEEE",
    "kind": "main_track",
-   "location": "Online",
-   "name": "MeMeA 2027 – Medical Measurement and Engineering Association Conference",
+   "location": "online",
+   "name": "Medical Measurement and Engineering Association 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "medical measurement",
     "AI",
-    "imaging"
+    "machine learning",
+    "medical imaging",
+    "medical measurement",
+    "healthcare technologies"
    ],
    "url": "https://www.instagram.com/p/DdWxggMkeNm"
   },
@@ -3377,12 +3785,12 @@
    "archival": true,
    "deadline": "2027-01-24",
    "deadline_type": "full_paper",
-   "event_date": "2027-04-15",
+   "event_date": "2027-03-15",
    "id": 198,
-   "indexing": "IEEE Xplore",
+   "indexing": "IEEE",
    "kind": "workshop",
    "location": "Online",
-   "name": "MeMeA 2027 – Medical Measurement and Engineering Applications",
+   "name": "MeMeA 2027 – Medical Measurement and Engineering Conference",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
@@ -3390,7 +3798,7 @@
     "AI",
     "Medical Imaging",
     "Sensing",
-    "Healthcare Technology"
+    "Instrumentation"
    ],
    "url": "https://www.instagram.com/p/DdWxggMkeNm"
   },
@@ -3440,26 +3848,62 @@
    "archival": true,
    "deadline": "2027-02-25",
    "deadline_type": "full_paper",
-   "event_date": null,
+   "event_date": "2027-09-27",
    "id": 125,
    "indexing": "Springer",
    "kind": "main_track",
-   "location": null,
+   "location": "Auckland, New Zealand",
    "name": "International Conference on Medical Image Computing and Computer Assisted Intervention 2027",
    "parent_conference": null,
-   "qualis": "A1",
+   "qualis": null,
    "reminded": [],
    "topics": [
-    "image formation",
-    "segmentation",
-    "multimodal",
-    "diagnosis",
-    "trustworthy AI",
-    "synthesis",
-    "fairness",
-    "surgical data"
+    "medical imaging",
+    "computer assisted intervention",
+    "machine learning",
+    "image analysis"
    ],
-   "url": "https://conferences.miccai.org/2027/EN/PAPER-SUBMISSION-GUIDELINES.html"
+   "url": "https://conferences.miccai.org/2027/en/PAPER-SUBMISSION-GUIDELINES.html"
+  },
+  "miwai2027|main_track|": {
+   "acronym": "MIWAI 2027",
+   "archival": null,
+   "deadline": "2027-05-02",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 313,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "online",
+   "name": "20th International Conference on Multi-Disciplinary Trends in Artificial Intelligence",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Artificial Intelligence"
+   ],
+   "url": "https://miwai27.miwai.org"
+  },
+  "miwbbrazil2027|event|": {
+   "acronym": "MIWB Brazil 2027",
+   "archival": null,
+   "deadline": "2027-06-01",
+   "deadline_type": "registration",
+   "event_date": "2027-06-01",
+   "id": 289,
+   "indexing": null,
+   "kind": "event",
+   "location": "Brasil (local a definir)",
+   "name": "Mining Innovation Without Borders Brazil 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "mineração",
+    "inovação",
+    "startups"
+   ],
+   "url": "https://auin.unesp.br/wp-content/uploads/2026/11/Boletim-de-Oportunidades-AUIN-4-Outubro.pdf"
   },
   "ml4h2027|main_track|": {
    "acronym": "ML4H 2027",
@@ -3523,6 +3967,27 @@
    ],
    "url": "https://trybibby.com/conference-deadlines"
   },
+  "naturecomm2027|event|": {
+   "acronym": "Nature Comm. 2027",
+   "archival": true,
+   "deadline": "2027-08-13",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 272,
+   "indexing": "Nature Publishing Group",
+   "kind": "event",
+   "location": "Online",
+   "name": "Nature Communications Collection – Machine learning in brain health: clinical applications, biomarkers, and personalised treatment",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "Brain Health",
+    "Clinical Applications"
+   ],
+   "url": "https://www.nature.com/ncomms/calls-for-papers?code=ce2df0e1-ecbd-47ae-9b90-bd3e5bafdbb7&error=cookies_not_supported&subject=Medicine"
+  },
   "neurips2027|main_track|": {
    "acronym": "NeurIPS 2027",
    "archival": true,
@@ -3544,6 +4009,27 @@
     "computational neuroscience"
    ],
    "url": "https://nips.cc/Conferences/2027/CallForPapers"
+  },
+  "nubankinternship2027|grant|": {
+   "acronym": "Nubank Internship 2027",
+   "archival": null,
+   "deadline": "2027-08-30",
+   "deadline_type": "registration",
+   "event_date": null,
+   "id": 293,
+   "indexing": null,
+   "kind": "grant",
+   "location": "Online (Brazil)",
+   "name": "Nubank 2027 Internship Program – Focus on AI",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Artificial Intelligence",
+    "Data Engineering",
+    "Software Development"
+   ],
+   "url": "https://www.estadao.com.br/tecmundo/big-techs/415316-nubank-abre-inscricoes-para-programa-de-estagio-2027-com-foco-em-ia"
   },
   "omni2027|main_track|": {
    "acronym": "OMNI 2027",
@@ -3578,7 +4064,7 @@
    "indexing": "ACM",
    "kind": "main_track",
    "location": "Prague, Czech Republic",
-   "name": "Object-Oriented Programming Systems, Languages and Applications",
+   "name": "Object-Oriented Programming Systems, Languages and Applications 2027",
    "parent_conference": null,
    "qualis": "A1",
    "reminded": [],
@@ -3588,6 +4074,27 @@
     "object-oriented systems"
    ],
    "url": "https://www.myhuiban.com/conference/162"
+  },
+  "or2027|event|": {
+   "acronym": "OR2027",
+   "archival": false,
+   "deadline": "2027-01-17",
+   "deadline_type": "grant",
+   "event_date": null,
+   "id": 295,
+   "indexing": null,
+   "kind": "event",
+   "location": "Salvador, Brazil",
+   "name": "Open Science Brazil Conference 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Open Science",
+    "Open Data",
+    "Research Transparency"
+   ],
+   "url": "https://www.instagram.com/cienciaabertabrasil?hl=en"
   },
   "pacis2027workshop|workshop|pacis 2027": {
    "acronym": "PACIS 2027 Workshop",
@@ -3602,7 +4109,9 @@
    "name": "Workshop proposals for PACIS 2027",
    "parent_conference": "PACIS 2027",
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "information systems",
     "data management",
@@ -3630,6 +4139,27 @@
     "privacy-enhancing technologies"
    ],
    "url": "https://www.ieee-security.org/CFP/Cipher-Call-for-Papers.html"
+  },
+  "places2027|workshop|": {
+   "acronym": "PLACES 2027",
+   "archival": true,
+   "deadline": "2027-01-30",
+   "deadline_type": "full_paper",
+   "event_date": "2027-04-11",
+   "id": 278,
+   "indexing": null,
+   "kind": "workshop",
+   "location": "Copenhagen, Denmark",
+   "name": "PLACES Workshop 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "spatial data",
+    "geographic information systems",
+    "AI"
+   ],
+   "url": "https://places-workshop.github.io/2027/cfp"
   },
   "precisionmedai2027|main_track|": {
    "acronym": "PrecisionMed AI 2027",
@@ -3716,6 +4246,27 @@
    ],
    "url": "https://attend.ieee.org/qai-2027/author-instructions-2"
   },
+  "recombseq2027|main_track|": {
+   "acronym": "RECOMB-Seq 2027",
+   "archival": true,
+   "deadline": "2027-02-01",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 282,
+   "indexing": "Springer",
+   "kind": "main_track",
+   "location": "Online",
+   "name": "RECOMB-Seq 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "computational biology",
+    "sequencing",
+    "algorithms"
+   ],
+   "url": "https://recomb-seq.github.io/seq2027/call_for_papers"
+  },
   "recombseq2027|workshop|recomb 2027": {
    "acronym": "RECOMB-Seq 2027",
    "archival": true,
@@ -3737,12 +4288,31 @@
    ],
    "url": "https://recomb-seq.github.io/seq2027/call_for_papers"
   },
+  "recsys2027|main_track|": {
+   "acronym": "RecSys 2027",
+   "archival": true,
+   "deadline": "2027-04-01",
+   "deadline_type": "abstract",
+   "event_date": null,
+   "id": 311,
+   "indexing": "ACM",
+   "kind": "main_track",
+   "location": "Online",
+   "name": "RecSys 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "Recommender Systems"
+   ],
+   "url": "https://reviewpaper.ai/deadlines/month/2027-04"
+  },
   "rio2c2027|event|": {
    "acronym": "Rio2C 2027",
    "archival": null,
-   "deadline": "2027-04-14",
+   "deadline": "2027-04-12",
    "deadline_type": "registration",
-   "event_date": "2027-04-14",
+   "event_date": "2027-04-12",
    "id": 254,
    "indexing": null,
    "kind": "event",
@@ -3752,9 +4322,9 @@
    "qualis": null,
    "reminded": [],
    "topics": [
-    "creativity",
-    "economy",
-    "digital"
+    "criatividade",
+    "economia criativa",
+    "tecnologia"
    ],
    "url": "https://www.tagawa.com.br/eventos/inovacao"
   },
@@ -3798,6 +4368,27 @@
     "automation"
    ],
    "url": "https://roboticsconference.org/information/cfp"
+  },
+  "saim2027|main_track|": {
+   "acronym": "SAIM 2027",
+   "archival": true,
+   "deadline": "2027-01-02",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 307,
+   "indexing": null,
+   "kind": "main_track",
+   "location": "Online",
+   "name": "8th International Conference on Soft Computing, Artificial Intelligence and Machine Learning",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "soft computing",
+    "AI",
+    "machine learning"
+   ],
+   "url": "https://www.slideshare.net/slideshow/call-for-papers-8th-international-conference-on-soft-computing-artificial-intelligence-and-machine-learning-saim-2027/289718586"
   },
   "samlworkshop2027|workshop|secrypt 2027": {
    "acronym": "SaML Workshop 2027",
@@ -3863,6 +4454,26 @@
    ],
    "url": "http://aideadlines.org"
   },
+  "sbceb2027|workshop|educomp 2027": {
+   "acronym": "SBC-EB 2027",
+   "archival": true,
+   "deadline": "2027-02-15",
+   "deadline_type": "full_paper",
+   "event_date": "2027-04-10",
+   "id": 300,
+   "indexing": "ACM",
+   "kind": "workshop",
+   "location": "online",
+   "name": "SBC-EB 2027 – IV Simpósio Brasileiro de Computação na Educação Básica",
+   "parent_conference": "EduComp 2027",
+   "qualis": "A2",
+   "reminded": [],
+   "topics": [
+    "computação na educação básica",
+    "currículo de informática"
+   ],
+   "url": "https://educomp.sbc.org.br/2027/index.php/sbc-eb-2027"
+  },
   "sbe2027|main_track|": {
    "acronym": "SBE 2027",
    "archival": null,
@@ -3908,16 +4519,17 @@
    "deadline_type": "full_paper",
    "event_date": null,
    "id": 65,
-   "indexing": "Springer",
+   "indexing": "IEEE",
    "kind": "main_track",
-   "location": "online (submissão via JEMS3)",
-   "name": "Simpósio Brasileiro de Redes de Computadores (SBRC) 2027 - Trilha Principal",
+   "location": "online",
+   "name": "Simpósio Brasileiro de Redes de Computadores 2027",
    "parent_conference": null,
-   "qualis": "A1",
+   "qualis": "A2",
    "reminded": [],
    "topics": [
-    "redes de computadores",
-    "sistemas distribuídos"
+    "Redes de Computadores",
+    "Comunicações",
+    "Segurança de Redes"
    ],
    "url": "https://sbrc.sbc.org.br/2027/index.php/chamada-de-trabalhos"
   },
@@ -3949,16 +4561,37 @@
    "deadline_type": "full_paper",
    "event_date": null,
    "id": 232,
-   "indexing": "Springer",
+   "indexing": "ACM",
    "kind": "main_track",
-   "location": "Campo Grande, MS, Brasil",
-   "name": "Trilha de Novas Ideias e Resultados Emergentes em Sistemas de Informação – SBSI 2027",
+   "location": "online",
+   "name": "Trilha de Novas Ideias e Resultados Emergentes em Sistemas de Informação (SBSI 2027)",
    "parent_conference": "SBSI 2027",
-   "qualis": "A1",
+   "qualis": "A2",
    "reminded": [],
    "topics": [
     "sistemas de informação",
     "inovação"
+   ],
+   "url": "https://www.instagram.com/sbsibrasil?hl=en"
+  },
+  "sbsi2027nire|main_track|xxiii simpós": {
+   "acronym": "SBSI 2027 NIRE",
+   "archival": true,
+   "deadline": "2027-02-26",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 315,
+   "indexing": "Springer",
+   "kind": "main_track",
+   "location": "online",
+   "name": "Trilha de Novas Ideias e Resultados Emergentes em Sistemas de Informação (NIRE) - SBSI 2027",
+   "parent_conference": "XXIII Simpósio Brasileiro de Sistemas de Informação",
+   "qualis": "A2",
+   "reminded": [],
+   "topics": [
+    "sistemas de informação",
+    "novas ideias",
+    "resultados emergentes"
    ],
    "url": "https://www.instagram.com/sbsibrasil?hl=en"
   },
@@ -3971,17 +4604,17 @@
    "id": 234,
    "indexing": "Springer",
    "kind": "main_track",
-   "location": "Cidade não especificada, Brasil",
-   "name": "Indústria e Inovação em Sistemas de Informação – Simpósio Brasileiro de Sistemas de Informação",
+   "location": "online",
+   "name": "Simpósio Brasileiro de Sistemas de Informação 2027",
    "parent_conference": null,
-   "qualis": "A2",
+   "qualis": "A1",
    "reminded": [],
    "topics": [
-    "sistemas de informação",
-    "indústria",
-    "inovação"
+    "Sistemas de Informação",
+    "Data Science",
+    "Business Intelligence"
    ],
-   "url": "https://sbsi.sbc.org.br/2027"
+   "url": "https://sbsi.sbc.org.br/2027/chamadas/chamada-pesquisa"
   },
   "sbsr2027|main_track|": {
    "acronym": "SBSR 2027",
@@ -4123,7 +4756,9 @@
    "name": "IEEE International Conference on SECON 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "machine learning",
     "networks",
@@ -4143,17 +4778,37 @@
    "indexing": "IEEE",
    "kind": "main_track",
    "location": "Rome, Italy",
-   "name": "International Conference on Security and Cryptography 2027",
+   "name": "International Conference on Security and Cryptography (SECRYPT) 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
     "cryptography",
-    "protocols",
-    "privacy",
-    "secure computation"
+    "security",
+    "privacy"
    ],
    "url": "https://www.ieee-security.org/Calendar/cfps/cfp-SECRYPT2027.html"
+  },
+  "secsc2027|main_track|": {
+   "acronym": "SECSC 2027",
+   "archival": true,
+   "deadline": "2027-04-04",
+   "deadline_type": "full_paper",
+   "event_date": "2027-04-09",
+   "id": 303,
+   "indexing": "IEEE",
+   "kind": "main_track",
+   "location": "Hangzhou, China",
+   "name": "Software Engineering & Computer Science Conference 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "software engineering",
+    "computer science",
+    "applications"
+   ],
+   "url": "https://www.allconferencealert.com/conference/software-engineering-and-computer-science-hangzhou-china-apr-2027-3151328"
   },
   "senaiaigenerativa2027|event|": {
    "acronym": "SENAI AI Generativa 2027",
@@ -4220,6 +4875,27 @@
    ],
    "url": "https://www.mdpi.com/journal/sensors/special_issues/H01DU4RU2G"
   },
+  "sensorsspecialissue2027|event|": {
+   "acronym": "Sensors Special Issue 2027",
+   "archival": true,
+   "deadline": "2027-04-30",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 271,
+   "indexing": "Springer",
+   "kind": "event",
+   "location": "Online",
+   "name": "Special Issue – Medical Imaging: Artificial Intelligence, Image Recognition, and Machine Learning Techniques (2nd Edition)",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "AI",
+    "Medical Imaging",
+    "Machine Learning"
+   ],
+   "url": "https://www.mdpi.com/journal/sensors/special_issues/H01DU4RU2G"
+  },
   "sigir2027workshop|workshop|sigir 2027": {
    "acronym": "SIGIR 2027 Workshop",
    "archival": false,
@@ -4247,20 +4923,19 @@
    "deadline_type": "full_paper",
    "event_date": "2027-07-19",
    "id": 28,
-   "indexing": "ACM",
+   "indexing": "ACM Digital Library",
    "kind": "main_track",
    "location": "San Jose, USA",
-   "name": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "name": "SIGIR 2027 – ACM Conference on Research and Development in Information Retrieval",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "information retrieval",
-    "search engines",
-    "ranking",
-    "evaluation"
+    "Information Retrieval",
+    "Search Engines",
+    "Data Mining"
    ],
-   "url": "https://www.opencurious.com/ai-conference-deadlines/sigir-2027"
+   "url": "https://conferenceagent.vercel.app/c/acm-sigir-conference-on-research-and-development-in-information-retrieval"
   },
   "sigir2027|workshop|sigir 2027": {
    "acronym": "SIGIR 2027",
@@ -4283,6 +4958,48 @@
     "information retrieval"
    ],
    "url": "https://sigir2027.org/pages/submit-resource.html"
+  },
+  "sigmetrics2027|main_track|": {
+   "acronym": "SIGMETRICS 2027",
+   "archival": true,
+   "deadline": "2027-01-11",
+   "deadline_type": "full_paper",
+   "event_date": "2027-06-07",
+   "id": 281,
+   "indexing": "ACM",
+   "kind": "main_track",
+   "location": "Atlanta, Georgia, USA",
+   "name": "International Conference on Measurement and Modeling of Computer Systems",
+   "parent_conference": null,
+   "qualis": "A1",
+   "reminded": [],
+   "topics": [
+    "performance evaluation",
+    "computer systems",
+    "modeling"
+   ],
+   "url": "https://www.myhuiban.com/conferences/qualis"
+  },
+  "simpsio2027|main_track|": {
+   "acronym": "Simpósio 2027",
+   "archival": true,
+   "deadline": "2027-02-13",
+   "deadline_type": "extended_abstract",
+   "event_date": "2027-05-20",
+   "id": 301,
+   "indexing": "SCOPUS",
+   "kind": "main_track",
+   "location": "online",
+   "name": "3º Simpósio Brasileiro de Computação na Educação Básica",
+   "parent_conference": null,
+   "qualis": "B1",
+   "reminded": [],
+   "topics": [
+    "educação básica",
+    "computação",
+    "práticas pedagógicas"
+   ],
+   "url": "https://pesquisaparainovacao.fapesp.br/3_simposio_brasileiro_de_computacao_na_educacao_basica/3922"
   },
   "smc2027|main_track|": {
    "acronym": "SMC 2027",
@@ -4309,23 +5026,23 @@
   },
   "sopauloinnovationweek2027|event|": {
    "acronym": "São Paulo Innovation Week 2027",
-   "archival": false,
+   "archival": null,
    "deadline": "2027-05-04",
    "deadline_type": "registration",
    "event_date": "2027-05-04",
    "id": 160,
    "indexing": null,
    "kind": "event",
-   "location": "São Paulo, Brazil",
+   "location": "São Paulo, Brasil",
    "name": "São Paulo Innovation Week 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
-    "innovation",
-    "technology"
+    "tecnologia",
+    "inovação"
    ],
-   "url": "https://rafoit.com.br/blog/eventos-de-tecnologia-e-ia-2027"
+   "url": "https://ebdicorp.com.br/maiores-eventos-de-tecnologia-do-brasil"
   },
   "southsummitbrazil2027|event|": {
    "acronym": "South Summit Brazil 2027",
@@ -4336,17 +5053,37 @@
    "id": 79,
    "indexing": null,
    "kind": "event",
-   "location": "Porto Alegre, Rio Grande do Sul, Brasil",
+   "location": "Porto Alegre, Brasil",
    "name": "South Summit Brazil 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
+    "inovação",
     "startups",
-    "investment",
-    "AI"
+    "IA"
    ],
-   "url": "https://www.tagawa.com.br/eventos/inovacao"
+   "url": "https://tagawa.com.br/eventos/inovacao"
+  },
+  "southsummitbrazilstartupcompetition2027|grant|south summit": {
+   "acronym": "South Summit Brazil Startup Competition 2027",
+   "archival": null,
+   "deadline": "2027-12-31",
+   "deadline_type": "grant",
+   "event_date": "2027-04-14",
+   "id": 286,
+   "indexing": null,
+   "kind": "grant",
+   "location": "Porto Alegre, Brasil",
+   "name": "South Summit Brazil Startup Competition 2027",
+   "parent_conference": "South Summit Brazil 2027",
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "startups",
+    "investimento"
+   ],
+   "url": "https://brasilinovador.com.br/startup-competition-participe-da-competicao-de-startups-no-south-summit-brazil-2027"
   },
   "specialissuemlforcybersecurity2027|grant|": {
    "acronym": "Special Issue ML for Cybersecurity 2027",
@@ -4384,7 +5121,8 @@
    "parent_conference": null,
    "qualis": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "signal integrity",
@@ -4395,21 +5133,21 @@
   },
   "splitech2027|main_track|": {
    "acronym": "SpliTech 2027",
-   "archival": null,
+   "archival": true,
    "deadline": "2027-02-18",
    "deadline_type": "full_paper",
    "event_date": null,
    "id": 116,
-   "indexing": "IEEE",
+   "indexing": null,
    "kind": "main_track",
-   "location": "online",
+   "location": null,
    "name": "SpliTech 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [],
    "topics": [
     "technology",
-    "systems"
+    "engineering"
    ],
    "url": "https://www.splitech.org/call-for-papers.html"
   },
@@ -4468,7 +5206,7 @@
    "indexing": "IEEE",
    "kind": "main_track",
    "location": "Quanzhou, China",
-   "name": "2027 Software and Systems Engineering Conference",
+   "name": "Software and Systems Engineering Conference",
    "parent_conference": null,
    "qualis": null,
    "reminded": [
@@ -4476,7 +5214,7 @@
    ],
    "topics": [
     "software engineering",
-    "systems engineering",
+    "systems",
     "applications"
    ],
    "url": "https://www.academic.net/show-34-907-1.html"
@@ -4502,6 +5240,27 @@
    ],
    "url": "https://signalprocessingsociety.org/events"
   },
+  "startupsummit2027|event|": {
+   "acronym": "Startup Summit 2027",
+   "archival": null,
+   "deadline": "2027-08-25",
+   "deadline_type": "registration",
+   "event_date": "2027-08-25",
+   "id": 287,
+   "indexing": null,
+   "kind": "event",
+   "location": "Florianópolis, Brasil",
+   "name": "Startup Summit 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "startups",
+    "inovação",
+    "ecossistema"
+   ],
+   "url": "https://pmaautomacao.com/noticia-de-mercado/__trashed-12"
+  },
   "summitaibrazil2027|event|": {
    "acronym": "Summit AI Brazil 2027",
    "archival": false,
@@ -4524,7 +5283,7 @@
    "url": "https://www.sympla.com.br/evento/summit-de-inteligencia-artificial-brasil-2027/3483014"
   },
   "sustech2027|main_track|": {
-   "acronym": "SusTech 2027",
+   "acronym": "Sustech 2027",
    "archival": true,
    "deadline": "2027-01-10",
    "deadline_type": "full_paper",
@@ -4532,18 +5291,18 @@
    "id": 250,
    "indexing": "IEEE",
    "kind": "main_track",
-   "location": "online",
-   "name": "SusTech 2027",
+   "location": null,
+   "name": "Late Papers Submission for Sustech Conference 2027",
    "parent_conference": null,
    "qualis": null,
    "reminded": [
     14
    ],
    "topics": [
-    "sustainable",
-    "technology"
+    "technology",
+    "sustainability"
    ],
-   "url": "https://ieee-sustech.org/2026/sustech-2027-call-for-later-papers"
+   "url": "https://site.ieee.org/sustech/call-for-papers"
   },
   "tits2027|main_track|": {
    "acronym": "T-ITS 2027",
@@ -4558,7 +5317,9 @@
    "name": "IEEE Transactions on Intelligent Systems",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Intelligent Systems",
     "Foundation Models"
@@ -4586,6 +5347,25 @@
    ],
    "url": "https://trybibby.com/conference-deadlines"
   },
+  "uist2027|main_track|": {
+   "acronym": "UIST 2027",
+   "archival": true,
+   "deadline": "2027-04-07",
+   "deadline_type": "full_paper",
+   "event_date": null,
+   "id": 312,
+   "indexing": "ACM",
+   "kind": "main_track",
+   "location": "Online",
+   "name": "UIST 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "User Interface Software and Technology"
+   ],
+   "url": "https://reviewpaper.ai/deadlines/month/2027-04"
+  },
   "usenixsecurity2027|main_track|": {
    "acronym": "USENIX Security 2027",
    "archival": true,
@@ -4595,7 +5375,7 @@
    "id": 35,
    "indexing": "ACM",
    "kind": "main_track",
-   "location": "Denver, USA",
+   "location": null,
    "name": "USENIX Security Symposium 2027",
    "parent_conference": null,
    "qualis": "A1",
@@ -4603,10 +5383,9 @@
    "topics": [
     "security",
     "privacy",
-    "cryptography",
-    "systems"
+    "cryptography"
    ],
-   "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+   "url": "http://www.usenix.org/conference/usenixsecurity27/call-for-papers"
   },
   "usenixsecurity27|main_track|": {
    "acronym": "USENIX Security '27",
@@ -4686,9 +5465,8 @@
    "qualis": null,
    "reminded": [],
    "topics": [
-    "creativity",
-    "innovation",
-    "entrepreneurship"
+    "criatividade",
+    "inovação"
    ],
    "url": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-de-promocao-do-empreendedorismo-e-da-inovacao-apoiara-11-eventos-no-primeiro-semestre-de-2027-confira-o-resultado-final"
   },
@@ -4707,8 +5485,8 @@
    "qualis": null,
    "reminded": [],
    "topics": [
-    "AI",
-    "Emerging Trends"
+    "Artificial Intelligence",
+    "Emerging Technologies"
    ],
    "url": "https://www.conferencealert.com/eventdetail/2334745"
   },
@@ -4731,6 +5509,27 @@
     "workshop"
    ],
    "url": "https://www.informatyka.agh.edu.pl/en/blog/agh-university-of-krakow-to-host-iccs-2027-call-for-papers-now-open"
+  },
+  "websummitlatam2027|event|": {
+   "acronym": "Web Summit LATAM 2027",
+   "archival": null,
+   "deadline": "2027-09-15",
+   "deadline_type": "registration",
+   "event_date": "2027-09-15",
+   "id": 290,
+   "indexing": null,
+   "kind": "event",
+   "location": "São Paulo, Brasil",
+   "name": "Web Summit 2027 (Latin America edition)",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "tecnologia",
+    "startups",
+    "inovação"
+   ],
+   "url": "https://ebdicorp.com.br/maiores-eventos-de-tecnologia-do-brasil"
   },
   "websummitrio2027|event|": {
    "acronym": "Web Summit Rio 2027",
@@ -4774,6 +5573,27 @@
     "Topographic Modeling"
    ],
    "url": "https://www.uni-bamberg.de/en/wg2027/call-for-papers"
+  },
+  "wit2027|event|": {
+   "acronym": "WIT 2027",
+   "archival": null,
+   "deadline": "2027-04-22",
+   "deadline_type": "registration",
+   "event_date": "2027-04-22",
+   "id": 288,
+   "indexing": null,
+   "kind": "event",
+   "location": "Marabá, Pará, Brasil",
+   "name": "X Workshop de Inovação Tecnológica WIT 2027",
+   "parent_conference": null,
+   "qualis": null,
+   "reminded": [],
+   "topics": [
+    "inovação",
+    "tecnologia",
+    "transferência de tecnologia"
+   ],
+   "url": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-de-promocao-do-empreendedorismo-e-da-inovacao-apoiara-11-eventos-no-primeiro-semestre-de-2027-confira-o-resultado-final"
   },
   "wit2027|workshop|": {
    "acronym": "WIT 2027",
@@ -4886,7 +5706,7 @@
   }
  },
  "ignored": [],
- "next_id": 268,
+ "next_id": 316,
  "next_sub": 1,
  "offset": 222979447,
  "subs": []
