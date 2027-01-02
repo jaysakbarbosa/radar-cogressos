@@ -99,7 +99,8 @@
    "qualis": "A1",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "NLP",
@@ -208,7 +209,11 @@
    "name": "14th International Conference on Artificial Intelligence and Applications",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "AI",
     "applications"
@@ -253,7 +258,9 @@
    "name": "AICon 2027 – International Conference on Artificial Intelligence and Society",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "artificial intelligence",
     "generative AI",
@@ -631,31 +638,6 @@
    ],
    "url": "https://journalsworld.com/conference/cai-2027-ieee-international-conference-on-artificial-intelligence-cai"
   },
-  "caice2027|main_track|": {
-   "acronym": "CAICE 2027",
-   "archival": true,
-   "deadline": "2027-01-01",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-15",
-   "id": 222,
-   "indexing": "EI C",
-   "kind": "main_track",
-   "location": "Beijing, China",
-   "name": "6th International Conference on Computer, Artificial Intelligence and Control Engineering",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "computer",
-    "artificial_intelligence",
-    "control_engineering"
-   ],
-   "url": "https://callforpaper.org/cfp/call-for-papers-caice-2027"
-  },
   "canadianai2027|main_track|": {
    "acronym": "CanadianAI 2027",
    "archival": true,
@@ -952,7 +934,9 @@
    "name": "15th Computing Conference 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "HPC",
@@ -976,7 +960,10 @@
    "name": "National Conference on Instructional Design (CONA.DI) 2027",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "Instructional Design",
     "AI in Education",
@@ -1043,7 +1030,9 @@
    "name": "CTD&TCC – Concurso de Trabalhos de Doutorado e TCC – EduComp 2027",
    "parent_conference": "EduComp 2027",
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "doutorado",
     "trabalho de conclusão de curso",
@@ -1259,31 +1248,6 @@
    ],
    "url": "https://www.eventineurope.com/blog/calls-for-papers-closing-february-2027"
   },
-  "eairaids2027|main_track|": {
-   "acronym": "EAI RAIDS 2027",
-   "archival": true,
-   "deadline": "2027-01-01",
-   "deadline_type": "full_paper",
-   "event_date": null,
-   "id": 151,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Vietnam (Hybrid)",
-   "name": "3rd EAI International Conference on Responsible Artificial Intelligence and Data Science",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "Responsible AI",
-    "Data Science",
-    "Artificial Intelligence"
-   ],
-   "url": "https://iad.donga.edu.vn/detail/call-for-papers-%E2%80%93-deadline-extension-%7C-3rd-eai-raids-2027-45416"
-  },
   "ease2027|workshop|ease 2027": {
    "acronym": "EASE 2027",
    "archival": true,
@@ -1440,7 +1404,9 @@
    "name": "EHRA 2027 Innovation Competition – AI and Digital Medicine in Clinical EP",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "AI",
     "Digital Medicine",
@@ -2090,31 +2056,6 @@
    ],
    "url": "https://www.conferencealert.com/eventdetail/2616198"
   },
-  "icaidset2027riyadh|main_track|": {
-   "acronym": "ICAIDSET 2027 (Riyadh)",
-   "archival": null,
-   "deadline": "2027-01-01",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-28",
-   "id": 223,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Riyadh, Saudi Arabia",
-   "name": "International Conference on Artificial Intelligence, Data Science & Emerging Technologies",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "artificial_intelligence",
-    "data_science",
-    "emerging_technologies"
-   ],
-   "url": "https://www.conferencealert.com/eventdetail/2616174"
-  },
   "icaidset2027|main_track|": {
    "acronym": "ICAIDSET 2027",
    "archival": true,
@@ -2128,7 +2069,11 @@
    "name": "International Conference on Artificial Intelligence, Data Science & Emerging Technologies",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "AI",
     "data science",
@@ -2781,7 +2726,9 @@
    "name": "International Conference on Programming Competition (ICPC) 2027 Journal Track",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "programming",
     "algorithms",
@@ -2874,56 +2821,6 @@
     "computer_engineering"
    ],
    "url": "https://www.conferencealert.com/eventdetail/2629431"
-  },
-  "icstaice2027shillong|main_track|": {
-   "acronym": "ICSTAICE 2027 (Shillong)",
-   "archival": null,
-   "deadline": "2027-01-01",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-21",
-   "id": 225,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Shillong, Meghalaya, India",
-   "name": "International Conference on Smart Technology, Artificial Intelligence and Computer Engineering",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "smart_technology",
-    "artificial_intelligence",
-    "computer_engineering"
-   ],
-   "url": "https://www.conferencealert.com/eventdetail/2629365"
-  },
-  "icstaice2027|main_track|": {
-   "acronym": "ICSTAICE 2027",
-   "archival": null,
-   "deadline": "2027-01-01",
-   "deadline_type": "full_paper",
-   "event_date": "2027-01-21",
-   "id": 180,
-   "indexing": null,
-   "kind": "main_track",
-   "location": "Shillong, Meghalaya, India",
-   "name": "International Conference on Smart Technology, Artificial Intelligence and Computer Engineering",
-   "parent_conference": null,
-   "qualis": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "smart_technology",
-    "artificial_intelligence",
-    "computer_engineering"
-   ],
-   "url": "https://www.conferencealert.com/eventdetail/2629365"
   },
   "ictect2027|main_track|": {
    "acronym": "ICT/ECT 2027",
@@ -3180,7 +3077,11 @@
    "name": "International Joint Conference on Artificial Intelligence",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "AI"
    ],
@@ -3455,7 +3356,9 @@
    "name": "Intelligent Systems for Molecular Biology",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "bioinformatics",
     "computational biology"
@@ -3960,7 +3863,9 @@
    "name": "ACM International Conference on Mobile Computing and Networking",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "Mobile Computing",
     "Networking"
@@ -4382,7 +4287,11 @@
    "name": "8th International Conference on Soft Computing, Artificial Intelligence and Machine Learning",
    "parent_conference": null,
    "qualis": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "soft computing",
     "AI",
@@ -4972,7 +4881,9 @@
    "name": "International Conference on Measurement and Modeling of Computer Systems",
    "parent_conference": null,
    "qualis": "A1",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "performance evaluation",
     "computer systems",
@@ -5674,7 +5585,8 @@
    "qualis": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "web science",
